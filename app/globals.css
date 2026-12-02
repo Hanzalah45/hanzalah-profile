@@ -359,6 +359,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .eg{margin-top:-12px;font-size:.88rem;color:var(--muted)}
 .form .btn{justify-self:start}
 .formnote{color:#8a5200;font-size:.94rem}
+.form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 
 /* footer */
 footer{margin-top:clamp(96px,12vw,184px);background:var(--ink);color:var(--paper);overflow:hidden}
