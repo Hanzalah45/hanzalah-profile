@@ -1,18 +1,15 @@
 'use client'
-import { useRef, useState } from 'react'
-import { AnimatePresence, motion, useMotionValue, useScroll, useSpring, useTransform, useVelocity } from 'motion/react'
+import { useState } from 'react'
+import { AnimatePresence, motion, useMotionValue, useSpring, useTransform, useVelocity } from 'motion/react'
 import { SectionHead, Reveal, Magnetic, Tilt, useFinePointer, EASE } from './Motion'
 import { CASES, MORE_WORK, DEMOS } from '@/lib/site'
 
 function Case({ c }) {
-  const ref = useRef(null)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], ['-6%', '6%'])
   return (
-    <article className="case" ref={ref}>
+    <article className="case">
       <motion.div className="shot-wrap" initial={{ opacity: 0, scale: 0.86 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true, amount: 0.25 }} transition={{ duration: 1.2, ease: EASE }}>
         <Tilt className="shot" max={7}>
-          <motion.img src={c.img} alt={c.alt} loading="lazy" style={{ y, scale: 1.14 }} />
+          <img src={c.img} alt={c.alt} width={c.w} height={c.h} loading="lazy" />
         </Tilt>
       </motion.div>
       <Reveal>
