@@ -14,17 +14,37 @@ function CopyBtn({ text }) {
 
 export default function Contact() {
   const [note, setNote] = useState('')
-  // The site is static, so the form opens the visitor's own email app with the message filled in.
-  const onSubmit = (e) => {
+  const [sending, setSending] = useState(false)
+  // Static site: the form posts to Web3Forms, which emails the message. Without a key it falls back to the visitor's email app.
+  const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY
+  const onSubmit = async (e) => {
     e.preventDefault()
-    const d = new FormData(e.currentTarget)
-    const subject = encodeURIComponent(`Payment problem from ${d.get('name')}`)
-    const body = encodeURIComponent(`${d.get('message')}
-
-${d.get('name')}
-${d.get('email')}`)
-    window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`
-    setNote(`Your email app should now be open. Press send there. If nothing opened, email ${SITE.email}`)
+    const form = e.currentTarget
+    const d = new FormData(form)
+    if (d.get('botcheck')) return
+    if (!key) {
+      const subject = encodeURIComponent(`Payment problem from ${d.get('name')}`)
+      const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('name')}\n${d.get('email')}`)
+      window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`
+      setNote(`Your email app should now be open. Press send there. If nothing opened, email ${SITE.email}`)
+      return
+    }
+    setSending(true)
+    setNote('')
+    d.append('access_key', key)
+    d.append('subject', `Payment problem from ${d.get('name')}`)
+    d.append('from_name', 'Portfolio site')
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { Accept: 'application/json' }, body: d })
+      const json = await res.json()
+      if (!json.success) throw new Error(json.message)
+      form.reset()
+      window.location.href = '/thanks/'
+    } catch {
+      setNote(`The message did not send. Please email ${SITE.email}`)
+    } finally {
+      setSending(false)
+    }
   }
   return (
     <>
@@ -51,11 +71,12 @@ ${d.get('email')}`)
           </Reveal>
           <Reveal delay={0.1}>
             <form className="form" name="symptom" onSubmit={onSubmit}>
+              <input type="checkbox" name="botcheck" className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" />
               <div className="field"><input id="f-name" name="name" required autoComplete="name" placeholder=" " /><label htmlFor="f-name">Your name</label></div>
               <div className="field"><input id="f-email" name="email" type="email" required autoComplete="email" placeholder=" " /><label htmlFor="f-email">Your email</label></div>
               <div className="field"><textarea id="f-msg" name="message" rows={4} required placeholder=" " /><label htmlFor="f-msg">What is going wrong?</label></div>
               <p className="eg">For example: customers pay, but orders stay on pending.</p>
-              <Magnetic as="button" className="btn solid big" type="submit" strength={0.2}>Send by email</Magnetic>
+              <Magnetic as="button" className="btn solid big" type="submit" strength={0.2} disabled={sending}>{sending ? 'Sending...' : 'Send message'}</Magnetic>
               {note ? <p className="formnote" role="status">{note}</p> : null}
             </form>
           </Reveal>
