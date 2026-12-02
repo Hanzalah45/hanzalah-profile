@@ -3,12 +3,14 @@ import { posts } from '@/lib/posts'
 
 export const dynamic = 'force-static'
 
+// Pages use the build date. Posts use their own "updated" date in lib/posts.js, change it when a post changes.
 export default function sitemap() {
-  const last = '2026-12-01'
+  const built = new Date().toISOString()
+  const latestPost = posts.map((p) => p.updated).sort().pop() || built
   return [
-    { url: `${SITE_URL}/`, lastModified: last },
-    { url: `${SITE_URL}/services/`, lastModified: last },
-    { url: `${SITE_URL}/blog/`, lastModified: last },
-    ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: last })),
+    { url: `${SITE_URL}/`, lastModified: built },
+    { url: `${SITE_URL}/services/`, lastModified: built },
+    { url: `${SITE_URL}/blog/`, lastModified: latestPost },
+    ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: p.updated })),
   ]
 }
