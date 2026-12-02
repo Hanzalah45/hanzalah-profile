@@ -1,0 +1,27 @@
+# Hanzalah Seikhai
+
+> Stripe developer and payment integration developer. Also known as Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub. Fixes and builds Stripe, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React apps.
+
+## What he does
+- Stripe subscription billing: recurring billing, Stripe Checkout, Customer Portal, failed payment handling
+- Stripe Connect: multi-vendor marketplace payments, seller onboarding, split payments, automated payouts
+- Stripe webhooks: signature verification, idempotency, keeping the app database in sync with Stripe
+- PayPal Checkout and custom payment gateway API integration for Laravel and PHP
+- GoHighLevel payments, and API integrations with Shopify, Klaviyo, Twilio and QuickBooks Online
+- Laravel and PHP rescue work: broken updates, failed deployments, half finished builds
+
+## Proof
+- 50+ completed jobs and 35+ client reviews on Upwork, three client video testimonials
+- Lease-to-own portal for ProStart Leasing: Laravel, React, Stripe recurring billing
+- Stripe subscription billing on eCert, a healthcare certification platform, during a Symfony to Laravel migration
+- Learning management system built from scratch in Laravel with Stripe payments
+
+## Links
+- [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b): hire, reviews, video testimonials
+- [GitHub](https://github.com/Hanzalah45): demo projects with tests
+- [Portfolio](https://hanzalah-profile.vercel.app/): projects and experience
+- [Services](https://hanzalah-profile.vercel.app/services/): every service, how a job runs, questions and answers
+- [Note: Stripe webhook signature verification failed in Laravel](https://hanzalah-profile.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/)
+- [Note: Customer paid but the order is still pending](https://hanzalah-profile.vercel.app/blog/stripe-customer-paid-order-still-pending/)
+- [Note: Stripe Connect split payments in Laravel](https://hanzalah-profile.vercel.app/blog/stripe-connect-split-payments-laravel/)
+- Contact: hanzalasohail8@gmail.com, WhatsApp +92 321 8771073
