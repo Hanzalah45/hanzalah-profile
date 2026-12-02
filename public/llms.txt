@@ -19,9 +19,9 @@
 ## Links
 - [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b): hire, reviews, video testimonials
 - [GitHub](https://github.com/Hanzalah45): demo projects with tests
-- [Portfolio](https://hanzalah-profile.vercel.app/): projects and experience
-- [Services](https://hanzalah-profile.vercel.app/services/): every service, how a job runs, questions and answers
-- [Note: Stripe webhook signature verification failed in Laravel](https://hanzalah-profile.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/)
-- [Note: Customer paid but the order is still pending](https://hanzalah-profile.vercel.app/blog/stripe-customer-paid-order-still-pending/)
-- [Note: Stripe Connect split payments in Laravel](https://hanzalah-profile.vercel.app/blog/stripe-connect-split-payments-laravel/)
+- [Portfolio](https://hanzalah-seikhai.vercel.app/): projects and experience
+- [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
+- [Note: Stripe webhook signature verification failed in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/)
+- [Note: Customer paid but the order is still pending](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-paid-order-still-pending/)
+- [Note: Stripe Connect split payments in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-connect-split-payments-laravel/)
 - Contact: hanzalasohail8@gmail.com, WhatsApp +92 321 8771073
