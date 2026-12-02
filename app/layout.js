@@ -21,6 +21,7 @@ export const metadata = {
   },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },
+  verification: { google: 'kd9S4SPVNPCU-o4z0JK72I5DXgogPL6c2y_OHaUVvx0' },
 }
 
 export const viewport = { themeColor: '#0F5C46', width: 'device-width', initialScale: 1, viewportFit: 'cover' }
