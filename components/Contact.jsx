@@ -16,7 +16,8 @@ export default function Contact() {
   const [note, setNote] = useState('')
   const [sending, setSending] = useState(false)
   // Static site: the form posts to Web3Forms, which emails the message. Without a key it falls back to the visitor's email app.
-  const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY
+  // Web3Forms access keys are public by design, so a default is kept here.
+  const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || '9a50cac5-3f3f-4113-820f-45050f0b5b89'
   const onSubmit = async (e) => {
     e.preventDefault()
     const form = e.currentTarget
