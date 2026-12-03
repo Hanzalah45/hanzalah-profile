@@ -2,6 +2,7 @@ import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { SITE, ALL_SERVICES } from '@/lib/site'
 import { posts } from '@/lib/posts'
+import { STACKS } from '@/lib/stacks'
 
 export const metadata = {
   title: { absolute: 'Freelance Stripe Developer for Hire | Hanzalah Seikhai' },
@@ -70,6 +71,9 @@ export default function StripeDeveloper() {
           </Reveal>
         ))}
       </div>
+
+      <Reveal as="h2" className="sec">By stack</Reveal>
+      <Reveal as="ul">{STACKS.map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
 
       <Reveal as="h2" className="sec">Notes on Stripe problems</Reveal>
       <Reveal as="ul">

@@ -1,0 +1,70 @@
+import { notFound } from 'next/navigation'
+import { Reveal } from '@/components/Motion'
+import JsonLd from '@/components/JsonLd'
+import { STACKS } from '@/lib/stacks'
+import { posts } from '@/lib/posts'
+import { SITE } from '@/lib/site'
+
+export function generateStaticParams() {
+  return STACKS.map((s) => ({ stack: s.slug }))
+}
+
+export async function generateMetadata({ params }) {
+  const { stack } = await params
+  const s = STACKS.find((x) => x.slug === stack)
+  if (!s) return {}
+  const title = `Stripe Developer for ${s.name} | Hanzalah Seikhai`
+  return {
+    title: { absolute: title.length <= 65 ? title : `Stripe Developer for ${s.name}` },
+    description: `Hire Hanzalah Seikhai, a freelance Stripe developer for ${s.name}. Subscriptions, webhooks and payment bug fixes on Upwork.`,
+    alternates: { canonical: `/stripe-developer/${s.slug}/` },
+  }
+}
+
+export default async function StackPage({ params }) {
+  const { stack } = await params
+  const s = STACKS.find((x) => x.slug === stack)
+  if (!s) notFound()
+  const notes = s.notes.map((n) => posts.find((p) => p.slug === n)).filter(Boolean)
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        name: `Stripe development for ${s.name}`,
+        url: `__SITE__/stripe-developer/${s.slug}/`,
+        description: s.intro,
+        areaServed: 'Worldwide',
+        provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
+          { '@type': 'ListItem', position: 2, name: 'Hire a Stripe developer', item: '__SITE__/stripe-developer/' },
+          { '@type': 'ListItem', position: 3, name: s.name, item: `__SITE__/stripe-developer/${s.slug}/` },
+        ],
+      },
+    ],
+  }
+  return (
+    <div className="wrap doc">
+      <JsonLd data={ld} />
+      <Reveal as="h1" y={24}>Stripe developer for {s.name}</Reveal>
+      <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai. {s.intro}</Reveal>
+      <Reveal className="cta" delay={0.12}>
+        <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
+        <a className="btn ghost big" href="/#contact">Send the error</a>
+      </Reveal>
+      <Reveal as="h2" className="sec">What I do in {s.name}</Reveal>
+      <Reveal as="ul">{s.points.map((p) => <li key={p}>{p}</li>)}</Reveal>
+      <Reveal as="h2" className="sec">Proof</Reveal>
+      <Reveal as="p">50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, three client video testimonials on the <a href="/#clients">home page</a>, and case studies in the <a href="/#work">work section</a>.</Reveal>
+      <Reveal as="h2" className="sec">Related notes</Reveal>
+      <Reveal as="ul">{notes.map((n) => <li key={n.slug}><a href={`/blog/${n.slug}/`}>{n.listTitle}</a></li>)}</Reveal>
+      <Reveal as="h2" className="sec">Other stacks</Reveal>
+      <Reveal as="ul">{STACKS.filter((x) => x.slug !== s.slug).map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
+      <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a> and every <a href="/services/">fixed-price service</a>.</Reveal>
+    </div>
+  )
+}
