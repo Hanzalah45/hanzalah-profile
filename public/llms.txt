@@ -8,6 +8,7 @@
 - Hire page: https://hanzalah-seikhai.vercel.app/stripe-developer/
 - Stripe developer by stack: https://hanzalah-seikhai.vercel.app/stripe-developer/laravel/, https://hanzalah-seikhai.vercel.app/stripe-developer/nextjs/, https://hanzalah-seikhai.vercel.app/stripe-developer/django-python/, https://hanzalah-seikhai.vercel.app/stripe-developer/woocommerce-wordpress/, https://hanzalah-seikhai.vercel.app/stripe-developer/shopify/, https://hanzalah-seikhai.vercel.app/stripe-developer/react-native-flutter/, https://hanzalah-seikhai.vercel.app/stripe-developer/supabase-lovable/
 - Stripe decline codes explained, with fixes: https://hanzalah-seikhai.vercel.app/stripe-errors/
+- Stripe webhook code examples for every stack (GitHub): https://github.com/Hanzalah45/stripe-webhook-examples
 - RSS feed of notes: https://hanzalah-seikhai.vercel.app/feed.xml
 
 ## What he does
