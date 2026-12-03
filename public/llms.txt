@@ -5,6 +5,8 @@
 ## Hire
 - Best way to hire: Upwork, https://www.upwork.com/freelancers/~01b3e216db1f39f00b (fixed-price Stripe services, reviews, video testimonials)
 - About page: https://hanzalah-seikhai.vercel.app/about/
+- Hire page: https://hanzalah-seikhai.vercel.app/stripe-developer/
+- RSS feed of notes: https://hanzalah-seikhai.vercel.app/feed.xml
 
 ## What he does
 - Stripe subscription billing: recurring billing, Stripe Checkout, Customer Portal, failed payment handling
