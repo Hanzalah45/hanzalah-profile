@@ -34,6 +34,7 @@ export default function Footer() {
               <li><a href="/blog/">Notes</a></li>
               <li><a href="/about/">About</a></li>
               <li><a href="/stripe-developer/">Hire a Stripe developer</a></li>
+              <li><a href="/stripe-errors/">Stripe decline codes</a></li>
               <li><a href="/#contact">Contact</a></li>
             </ul>
           </div>
