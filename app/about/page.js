@@ -4,7 +4,7 @@ import { SITE } from '@/lib/site'
 import { posts } from '@/lib/posts'
 
 export const metadata = {
-  title: 'About Hanzalah Seikhai, Stripe Developer',
+  title: { absolute: 'About Hanzalah Seikhai, Stripe Developer' },
   description: 'Hanzalah Seikhai is a Stripe developer who fixes and builds Stripe subscriptions, Connect, webhooks and payment gateways in Laravel, PHP, Node.js and React apps. Hire on Upwork.',
   alternates: { canonical: '/about/' },
 }
