@@ -10,6 +10,7 @@ export default function sitemap() {
   return [
     { url: `${SITE_URL}/`, lastModified: built },
     { url: `${SITE_URL}/services/`, lastModified: built },
+    { url: `${SITE_URL}/about/`, lastModified: built },
     { url: `${SITE_URL}/blog/`, lastModified: latestPost },
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: p.updated })),
   ]
