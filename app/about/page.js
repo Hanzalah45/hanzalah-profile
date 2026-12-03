@@ -5,7 +5,7 @@ import { posts } from '@/lib/posts'
 
 export const metadata = {
   title: { absolute: 'About Hanzalah Seikhai, Stripe Developer' },
-  description: 'Hanzalah Seikhai is a Stripe developer who fixes and builds Stripe subscriptions, Connect, webhooks and payment gateways in Laravel, PHP, Node.js and React apps. Hire on Upwork.',
+  description: 'Hanzalah Seikhai is a Stripe and payment integration developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Hire on Upwork.',
   alternates: { canonical: '/about/' },
 }
 
@@ -21,7 +21,7 @@ const ld = {
     url: '__SITE__/',
     image: '__SITE__/og.jpg',
     worksFor: { '@type': 'Organization', name: 'CoreHives', url: 'https://corehives.com' },
-    knowsAbout: ['Stripe', 'Stripe Billing', 'Stripe Checkout', 'Stripe Connect', 'Stripe webhooks', 'Laravel Cashier', 'PayPal', 'Laravel', 'PHP', 'Node.js', 'React', 'Next.js', 'Supabase'],
+    knowsAbout: ['Stripe', 'Stripe Billing', 'Stripe Checkout', 'Stripe Connect', 'Stripe webhooks', 'Laravel Cashier', 'PayPal', 'Square', 'Braintree', 'Authorize.Net', 'Razorpay', 'Laravel', 'PHP', 'Node.js', 'React', 'Next.js', 'Python', 'Django', 'FastAPI', 'WooCommerce', 'Shopify', 'Supabase', 'React Native', 'Flutter'],
     sameAs: [SITE.upwork, SITE.linkedin, SITE.github],
   },
 }
@@ -37,7 +37,7 @@ export default function About() {
 
       <Reveal as="h2" className="sec">What I work on</Reveal>
       <Reveal as="p">
-        Stripe Checkout, Stripe Billing and the Customer Portal, Stripe Connect, webhooks and idempotency, PayPal Checkout and custom payment gateway APIs. Most of my work is in Laravel and PHP, Node.js, React and Next.js, and Supabase apps, including apps started with AI builders such as Lovable and Replit.
+        Stripe Checkout, Stripe Billing and the Customer Portal, Stripe Connect, webhooks and idempotency, plus PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom payment gateway APIs. I work on any stack: Laravel and PHP, Node.js, React and Next.js, Python with Django or FastAPI, WordPress and WooCommerce, Shopify, Supabase, and React Native or Flutter apps, including apps started with AI builders such as Lovable and Replit.
       </Reveal>
 
       <Reveal as="h2" className="sec">Proof</Reveal>
