@@ -483,3 +483,10 @@ footer{margin-top:clamp(96px,12vw,184px);background:var(--ink);color:var(--paper
   .curtain{display:none}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+/* Stripe decline codes table */
+.tablewrap{overflow-x:auto;margin:1.5rem 0}
+.tablewrap table{width:100%;border-collapse:collapse;font-size:.95rem}
+.tablewrap th,.tablewrap td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid rgba(0,0,0,.08);vertical-align:top}
+.tablewrap th{font-weight:600}
+.tablewrap td:first-child{white-space:nowrap}

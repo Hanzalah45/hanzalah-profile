@@ -1,5 +1,6 @@
 import { SITE_URL } from '@/lib/site'
 import { posts } from '@/lib/posts'
+import { DETAILED } from '@/lib/stripeErrors'
 
 export const dynamic = 'force-static'
 
@@ -13,6 +14,8 @@ export default function sitemap() {
     { url: `${SITE_URL}/about/`, lastModified: built },
     { url: `${SITE_URL}/stripe-developer/`, lastModified: built },
     { url: `${SITE_URL}/blog/`, lastModified: latestPost },
+    { url: `${SITE_URL}/stripe-errors/`, lastModified: built },
+    ...DETAILED.map((d) => ({ url: `${SITE_URL}/stripe-errors/${d.code}/`, lastModified: built })),
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: p.updated })),
   ]
 }
