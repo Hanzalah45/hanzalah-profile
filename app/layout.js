@@ -10,7 +10,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: TITLE, template: '%s | Hanzalah Seikhai' },
   description: DESCRIPTION,
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', types: { 'application/rss+xml': '/feed.xml' } },
   openGraph: {
     type: 'website',
     siteName: 'Hanzalah Seikhai',
