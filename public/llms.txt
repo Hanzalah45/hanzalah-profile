@@ -2,6 +2,10 @@
 
 > Stripe developer and payment integration developer. Also known as Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub. Fixes and builds Stripe, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React apps.
 
+## Hire
+- Best way to hire: Upwork, https://www.upwork.com/freelancers/~01b3e216db1f39f00b (fixed-price Stripe services, reviews, video testimonials)
+- About page: https://hanzalah-seikhai.vercel.app/about/
+
 ## What he does
 - Stripe subscription billing: recurring billing, Stripe Checkout, Customer Portal, failed payment handling
 - Stripe Connect: multi-vendor marketplace payments, seller onboarding, split payments, automated payouts
@@ -18,10 +22,21 @@
 
 ## Links
 - [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b): hire, reviews, video testimonials
+- [LinkedIn](https://www.linkedin.com/in/hanzalah-seikhai-9a4907227): professional profile
 - [GitHub](https://github.com/Hanzalah45): demo projects with tests
 - [Portfolio](https://hanzalah-seikhai.vercel.app/): projects and experience
+- [About](https://hanzalah-seikhai.vercel.app/about/): who he is and how to hire him
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
-- [Note: Stripe webhook signature verification failed in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/)
-- [Note: Customer paid but the order is still pending](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-paid-order-still-pending/)
-- [Note: Stripe Connect split payments in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-connect-split-payments-laravel/)
+
+## Notes on Stripe problems
+- [How to hire a Stripe developer](https://hanzalah-seikhai.vercel.app/blog/hire-a-stripe-developer/): Eight questions to ask first, and what a good answer sounds like.
+- [Stripe subscription payment failed](https://hanzalah-seikhai.vercel.app/blog/stripe-subscription-failed-payment-handling/): invoice.payment_failed, retries, past_due, and when to cut access.
+- [Stripe charged the customer twice](https://hanzalah-seikhai.vercel.app/blog/stripe-duplicate-charges-idempotency/): Five causes of duplicate payments and the fix for each.
+- [Laravel Cashier webhook not working](https://hanzalah-seikhai.vercel.app/blog/laravel-cashier-stripe-webhook-not-working/): Route, CSRF, secret, events, queue and customer id.
+- [Stripe Checkout vs Payment Intents](https://hanzalah-seikhai.vercel.app/blog/stripe-checkout-vs-payment-intents/): Which to pick for one-time payments and subscriptions.
+- [Stripe in a Lovable or Supabase app](https://hanzalah-seikhai.vercel.app/blog/stripe-supabase-lovable-payment-not-updating/): Payment goes through, but the user is never upgraded.
+- [Customer paid but the order is still pending](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-paid-order-still-pending/): Seven causes in a Stripe integration, and how to fix the orders that are already stuck.
+- [Stripe webhook signature verification failed in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-signature-verification-failed-laravel/): Six causes and the fix for each.
+- [Stripe Connect split payments in Laravel](https://hanzalah-seikhai.vercel.app/blog/stripe-connect-split-payments-laravel/): Which charge type to use, seller onboarding, and four common mistakes.
+
 - Contact: hanzalasohail8@gmail.com, WhatsApp +92 321 8771073
