@@ -1,6 +1,6 @@
 # Hanzalah Seikhai
 
-> Stripe developer and payment integration developer. Also known as Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub. Fixes and builds Stripe, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React apps.
+> Stripe developer and payment integration developer for any stack. Also known as Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub. Fixes and builds Stripe, PayPal and custom payment gateway integrations in Laravel, PHP, Node.js, Next.js, React, Python (Django, FastAPI), WordPress and WooCommerce, Shopify, and React Native or Flutter apps. Gateways include Stripe, PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom APIs.
 
 ## Hire
 - Best way to hire: Upwork, https://www.upwork.com/freelancers/~01b3e216db1f39f00b (fixed-price Stripe services, reviews, video testimonials)
@@ -12,7 +12,8 @@
 - Stripe subscription billing: recurring billing, Stripe Checkout, Customer Portal, failed payment handling
 - Stripe Connect: multi-vendor marketplace payments, seller onboarding, split payments, automated payouts
 - Stripe webhooks: signature verification, idempotency, keeping the app database in sync with Stripe
-- PayPal Checkout and custom payment gateway API integration for Laravel and PHP
+- PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom payment gateway API integration
+- Stacks: Laravel and PHP, Node.js, Next.js, React, Python (Django, FastAPI), WordPress and WooCommerce, Shopify, React Native and Flutter
 - GoHighLevel payments, and API integrations with Shopify, Klaviyo, Twilio and QuickBooks Online
 - Laravel and PHP rescue work: broken updates, failed deployments, half finished builds
 
@@ -30,7 +31,13 @@
 - [About](https://hanzalah-seikhai.vercel.app/about/): who he is and how to hire him
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
 
-## Notes on Stripe problems
+## Notes on Stripe and payment problems
+- [Stripe webhook in Next.js App Router](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-nextjs-app-router/): Raw body, runtime, middleware and Vercel protection.
+- [Stripe webhook in Django or FastAPI](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-django-fastapi-python/): Raw body, CSRF, secrets and duplicate events in Python.
+- [WooCommerce Stripe orders stuck on pending](https://hanzalah-seikhai.vercel.app/blog/woocommerce-stripe-order-pending-webhook/): Webhook URL, secret, caching and firewalls in WordPress.
+- [Stripe in React Native or Flutter](https://hanzalah-seikhai.vercel.app/blog/stripe-react-native-flutter-payment-sheet/): PaymentSheet, server side intents and the mistakes that leak keys.
+- [PayPal webhook not working](https://hanzalah-seikhai.vercel.app/blog/paypal-webhook-not-working-verify-signature/): Webhook id, sandbox vs live, verification and events.
+- [Integrating any payment gateway](https://hanzalah-seikhai.vercel.app/blog/payment-gateway-integration-square-authorize-net-braintree/): Square, Authorize.Net, Braintree, Razorpay and others.
 - [How to hire a Stripe developer](https://hanzalah-seikhai.vercel.app/blog/hire-a-stripe-developer/): Eight questions to ask first, and what a good answer sounds like.
 - [Stripe subscription payment failed](https://hanzalah-seikhai.vercel.app/blog/stripe-subscription-failed-payment-handling/): invoice.payment_failed, retries, past_due, and when to cut access.
 - [Stripe charged the customer twice](https://hanzalah-seikhai.vercel.app/blog/stripe-duplicate-charges-idempotency/): Five causes of duplicate payments and the fix for each.
