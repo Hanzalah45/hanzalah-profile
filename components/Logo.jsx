@@ -12,11 +12,11 @@ export function Mark({ size = 42 }) {
 
 export default function Logo() {
   return (
-    <a className="brand" href="/" aria-label="Hanzalah Seikhai, Stripe developer">
+    <a className="brand" href="/" aria-label="Hanzalah Seikhai, Stripe Certified Developer">
       <Mark />
       <span className="lock">
         <b>Hanzalah Seikhai</b>
-        <i>Stripe developer</i>
+        <i>Stripe Certified Developer</i>
       </span>
     </a>
   )
