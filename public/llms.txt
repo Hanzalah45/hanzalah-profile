@@ -35,6 +35,17 @@
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
 
 ## Notes on Stripe and payment problems
+- [Save a card and charge later](https://hanzalah-seikhai.vercel.app/blog/stripe-save-card-charge-later-setupintent/): SetupIntent, off-session charges and 3D Secure.
+- [Stripe Customer Portal setup](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-portal-setup/): Configuration, sessions and the webhooks that keep access in sync.
+- [Stripe free trial subscriptions](https://hanzalah-seikhai.vercel.app/blog/stripe-free-trial-subscription/): Trials in Checkout, no-card trials and the end of trial.
+- [Stripe refunds API](https://hanzalah-seikhai.vercel.app/blog/stripe-refunds-api-example/): Full and partial refunds, failures and double refund protection.
+- [Stripe Radar rules](https://hanzalah-seikhai.vercel.app/blog/stripe-radar-rules/): Risk levels, first rules, lists and card testing.
+- [Stripe test clocks](https://hanzalah-seikhai.vercel.app/blog/stripe-test-clocks-subscription-testing/): Move time forward to test renewals, trials and dunning.
+- [Stripe Tax setup](https://hanzalah-seikhai.vercel.app/blog/stripe-tax-setup/): Registrations, tax codes, addresses and automatic_tax.
+- [Stripe payout reconciliation](https://hanzalah-seikhai.vercel.app/blog/stripe-payout-reconciliation-balance-transactions/): Balance transactions per payout, fees, refunds and reports.
+- [PaymentIntent statuses and events](https://hanzalah-seikhai.vercel.app/blog/stripe-paymentintent-statuses-events/): requires_payment_method to succeeded, and which events to handle.
+- [Stripe Checkout subscriptions](https://hanzalah-seikhai.vercel.app/blog/stripe-checkout-subscription-integration/): Prices, session, webhooks and access control.
+- [Payment security checklist](https://hanzalah-seikhai.vercel.app/blog/stripe-payment-integration-security-checklist/): Keys, webhooks, prices, PCI scope and team access.
 - [Stripe card_declined and decline codes](https://hanzalah-seikhai.vercel.app/blog/stripe-card-declined-decline-codes/): Error code vs decline_code, soft and hard declines, retries.
 - [Migrate PayPal or Braintree to Stripe](https://hanzalah-seikhai.vercel.app/blog/migrate-paypal-braintree-to-stripe/): Saved cards, subscriptions, renewal dates and cutover.
 - [Stripe webhook in Next.js App Router](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-nextjs-app-router/): Raw body, runtime, middleware and Vercel protection.
