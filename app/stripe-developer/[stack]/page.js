@@ -59,7 +59,7 @@ export default async function StackPage({ params }) {
       <Reveal as="h2" className="sec">What I do in {s.name}</Reveal>
       <Reveal as="ul">{s.points.map((p) => <li key={p}>{p}</li>)}</Reveal>
       <Reveal as="h2" className="sec">Proof</Reveal>
-      <Reveal as="p">50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, three client video testimonials on the <a href="/#clients">home page</a>, and case studies in the <a href="/#work">work section</a>.</Reveal>
+      <Reveal as="p"><a href={SITE.cert}>{SITE.certName}</a>. 50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, three client video testimonials on the <a href="/#clients">home page</a>, and case studies in the <a href="/#work">work section</a>.</Reveal>
       <Reveal as="h2" className="sec">Related notes</Reveal>
       <Reveal as="ul">{notes.map((n) => <li key={n.slug}><a href={`/blog/${n.slug}/`}>{n.listTitle}</a></li>)}</Reveal>
       <Reveal as="h2" className="sec">Other stacks</Reveal>
