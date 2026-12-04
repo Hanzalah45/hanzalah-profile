@@ -115,6 +115,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .pitch{padding-top:44px}
 .lede{font-size:clamp(1.15rem,1.7vw,1.55rem);line-height:1.45;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cert{margin-top:18px;font-size:.92rem;color:var(--muted)}
+.cert b{color:var(--ink)}
+.cert a{text-decoration:underline}
 .trust{padding-top:44px}
 .trust div{border-top:1.5px solid var(--ink);padding:10px 0 18px}
 .trust dt{font:850 2.1rem/1 var(--disp);font-stretch:118%}
