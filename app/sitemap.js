@@ -5,9 +5,11 @@ import { STACKS } from '@/lib/stacks'
 
 export const dynamic = 'force-static'
 
-// Pages use the build date. Posts use their own "updated" date in lib/posts.js, change it when a post changes.
+// Pages use PAGES_UPDATED. Change it when page content changes, not on every build, so Google can trust lastmod.
+// Posts use their own "updated" date in lib/posts.js, change it when a post changes.
+const PAGES_UPDATED = '2026-12-04'
 export default function sitemap() {
-  const built = new Date().toISOString()
+  const built = PAGES_UPDATED
   const latestPost = posts.map((p) => p.updated).sort().pop() || built
   return [
     { url: `${SITE_URL}/`, lastModified: built },
