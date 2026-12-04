@@ -109,6 +109,7 @@ export default function Hero() {
             <Magnetic className="btn solid big" href={SITE.upwork}>Hire me on Upwork</Magnetic>
             <Magnetic className="btn big" href="#contact">Contact me directly</Magnetic>
           </div>
+          <p className="cert"><b>{SITE.certName}.</b> <a href={SITE.cert} target="_blank" rel="noopener">Verify the credential on Stripe</a></p>
         </motion.div>
         <motion.dl className="trust" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1.1 }}>
           {TRUST.map(([b, s]) => (<div key={s}><dt>{b}</dt><dd>{s}</dd></div>))}
