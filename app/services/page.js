@@ -47,6 +47,10 @@ export default function Services() {
         ))}
       </ol>
 
+      <Reveal as="p">
+        Comparing developers first? Read <a href="/blog/hire-a-stripe-developer/">how to hire a Stripe developer</a>, or see <a href="/stripe-developer/">Stripe developer by stack</a> and the <a href="/stripe-errors/">Stripe decline codes guide</a>.
+      </Reveal>
+
       <Reveal as="h2" className="sec">Questions</Reveal>
       <div className="faq">
         {FAQ.map(([q, a], i) => (
