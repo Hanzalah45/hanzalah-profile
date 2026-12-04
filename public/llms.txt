@@ -35,6 +35,8 @@
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
 
 ## Notes on Stripe and payment problems
+- [Stripe card_declined and decline codes](https://hanzalah-seikhai.vercel.app/blog/stripe-card-declined-decline-codes/): Error code vs decline_code, soft and hard declines, retries.
+- [Migrate PayPal or Braintree to Stripe](https://hanzalah-seikhai.vercel.app/blog/migrate-paypal-braintree-to-stripe/): Saved cards, subscriptions, renewal dates and cutover.
 - [Stripe webhook in Next.js App Router](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-nextjs-app-router/): Raw body, runtime, middleware and Vercel protection.
 - [Stripe webhook in Django or FastAPI](https://hanzalah-seikhai.vercel.app/blog/stripe-webhook-django-fastapi-python/): Raw body, CSRF, secrets and duplicate events in Python.
 - [WooCommerce Stripe orders stuck on pending](https://hanzalah-seikhai.vercel.app/blog/woocommerce-stripe-order-pending-webhook/): Webhook URL, secret, caching and firewalls in WordPress.
