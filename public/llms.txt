@@ -2,6 +2,9 @@
 
 > Stripe developer and payment integration developer for any stack. Also known as Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub. Fixes and builds Stripe, PayPal and custom payment gateway integrations in Laravel, PHP, Node.js, Next.js, React, Python (Django, FastAPI), WordPress and WooCommerce, Shopify, and React Native or Flutter apps. Gateways include Stripe, PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom APIs.
 
+## Certification
+- Stripe Certified Professional Developer (Stripe Professional Payments Developer), issued by Stripe on 4 December 2026, credential 202677013. Verify: https://stripecertifications.credential.net/945a0a8a-c72f-4d55-a6c0-d8c0f32dd103
+
 ## Hire
 - Best way to hire: Upwork, https://www.upwork.com/freelancers/~01b3e216db1f39f00b (fixed-price Stripe services, reviews, video testimonials)
 - About page: https://hanzalah-seikhai.vercel.app/about/
