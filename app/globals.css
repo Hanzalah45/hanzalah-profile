@@ -113,6 +113,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .portrait .tilt{border:6px solid var(--paper);background:var(--ink)}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
 .pitch{padding-top:44px}
+.herokick{margin:0 0 14px;font:500 .9rem/1.4 var(--mono);letter-spacing:.02em;color:var(--muted);text-transform:none;max-width:34em}
 .lede{font-size:clamp(1.15rem,1.7vw,1.55rem);line-height:1.45;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .certchip{position:absolute;z-index:6;right:clamp(18px,4.6vw,80px);bottom:24px;display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--ink);font:800 .95rem var(--disp);padding:10px 16px;text-decoration:none;cursor:pointer}

@@ -90,7 +90,7 @@ export default function Hero() {
         </motion.div>
         <motion.div className="layer over" style={{ clipPath: clip }}>
           <motion.div className="over-in" style={{ y: drift }}>
-            <div className="wrap"><Lines word="paid" as="h1" /></div>
+            <div className="wrap"><Lines word="paid" as="p" /></div>
             <span className="tape">order #1042 &middot; $49.00 &middot; status: paid</span>
           </motion.div>
         </motion.div>
@@ -107,7 +107,8 @@ export default function Hero() {
         <motion.div className="portrait" style={{ y: photoY }} initial={{ clipPath: 'inset(100% 0% 0% 0%)' }} animate={{ clipPath: 'inset(0% 0% 0% 0%)' }} transition={{ duration: 1.2, delay: 0.8, ease: EASE }}>
           <Tilt max={12}><img src="/img/hero.jpg" alt="Hanzalah Seikhai" fetchPriority="high" /></Tilt>
         </motion.div>
-        <motion.div className="pitch" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.9, ease: EASE }}>
+        <motion.div className="pitch" initial={{ y: 30 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.3, ease: EASE }}>
+          <h1 className="herokick">Hanzalah Seikhai, Stripe certified payment integration developer</h1>
           <p className="lede">I fix and build Stripe subscriptions, Stripe Connect, webhooks and custom payment gateways inside Laravel, PHP, Node.js and React apps that are already live.</p>
           <div className="cta">
             <Magnetic className="btn solid big" href={SITE.upwork}>Hire me on Upwork</Magnetic>
