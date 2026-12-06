@@ -67,7 +67,7 @@ export default function PaymentGateways() {
       ])} />
       <Reveal as="h1" y={24}>Payment gateway integration developer</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
-        I am Hanzalah Seikhai. Stripe comes first in my work, and I am a Stripe Certified Professional Developer. I also build and fix PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom gateway integrations inside apps that are already live, so a paid order always reaches your database.
+        I am Hanzalah Seikhai. Stripe comes first in my work, and I am a Stripe Professional Payments Developer. I also build and fix PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom gateway integrations inside apps that are already live, so a paid order always reaches your database.
       </Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>

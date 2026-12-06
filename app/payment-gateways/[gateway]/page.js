@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   if (!g) return {}
   const title = `${g.name} Integration Developer for Hire | Hanzalah Seikhai`
   return withSocial({
-    title: { absolute: title.length <= 65 ? title : `${g.name} Integration Developer for Hire` },
+    title: { absolute: title.length <= 60 ? title : `${g.name} Integration Developer for Hire` },
     description: g.desc,
     alternates: { canonical: `/payment-gateways/${g.slug}/` },
   })

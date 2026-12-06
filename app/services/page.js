@@ -29,6 +29,10 @@ export default function Services() {
         ))}
       </div>
 
+      <Reveal as="p">
+        The two biggest jobs have their own pages, with how a project runs and real examples: <a href="/stripe-developer/subscriptions/">Stripe subscription billing</a> and <a href="/stripe-developer/stripe-connect/">Stripe Connect for marketplaces</a>.
+      </Reveal>
+
       <Reveal as="h2" className="sec">Around the payment</Reveal>
       <div className="svc plain">
         {AROUND.map((a) => (

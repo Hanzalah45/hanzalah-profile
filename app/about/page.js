@@ -17,7 +17,7 @@ const ld = [
     '@type': 'ProfilePage',
     '@id': '__SITE__/about/#profile',
     url: '__SITE__/about/',
-    name: 'About Hanzalah Seikhai, Stripe Certified Professional Developer',
+    name: 'About Hanzalah Seikhai, Stripe Professional Payments Developer',
     dateModified: '2026-12-06',
     mainEntity: PERSON,
   },

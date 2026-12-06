@@ -17,6 +17,8 @@ export default function sitemap() {
     { url: `${SITE_URL}/services/`, lastModified: built },
     { url: `${SITE_URL}/about/`, lastModified: built },
     { url: `${SITE_URL}/stripe-developer/`, lastModified: built },
+    { url: `${SITE_URL}/stripe-developer/subscriptions/`, lastModified: built },
+    { url: `${SITE_URL}/stripe-developer/stripe-connect/`, lastModified: built },
     { url: `${SITE_URL}/blog/`, lastModified: latestPost },
     ...STACKS.map((x) => ({ url: `${SITE_URL}/stripe-developer/${x.slug}/`, lastModified: built })),
     { url: `${SITE_URL}/payment-gateways/`, lastModified: built },

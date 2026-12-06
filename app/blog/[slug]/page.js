@@ -5,6 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import { breadcrumbLd, CREDENTIAL, SAME_AS } from '@/lib/jsonld'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
+import { topicOf, relatedPosts } from '@/lib/topics'
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }))
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }) {
   const p = posts.find((x) => x.slug === slug)
   if (!p) return {}
   return withSocial({
-    title: { absolute: p.title },
+    title: { absolute: p.metaTitle || p.title },
     description: p.description,
     alternates: { canonical: `/blog/${slug}/` },
     authors: [{ name: 'Hanzalah Seikhai', url: '/about/' }],
@@ -45,7 +46,7 @@ function postLd(p) {
           '@id': '__SITE__/#person',
           name: 'Hanzalah Seikhai',
           url: '__SITE__/',
-          jobTitle: 'Stripe Certified Professional Developer',
+          jobTitle: 'Stripe Professional Payments Developer',
           hasCredential: CREDENTIAL,
           sameAs: SAME_AS,
         },
@@ -59,7 +60,8 @@ export default async function Post({ params }) {
   const { slug } = await params
   const p = posts.find((x) => x.slug === slug)
   if (!p) notFound()
-  const more = posts.filter((x) => x.slug !== slug).slice(0, 3)
+  const more = relatedPosts(slug, posts)
+  const hire = topicOf(slug).hire
   return (
     <div className="wrap">
       <JsonLd data={postLd(p)} />
@@ -75,6 +77,7 @@ export default async function Post({ params }) {
         <Reveal as="p" className="kicker">
           Written by <a href="/about/">Hanzalah Seikhai</a>, Stripe developer. Hire me on <a href={SITE.upwork}>Upwork</a>.
         </Reveal>
+        <p>Need this fixed or built in your app? See my page as a <a href={hire.href}>{hire.label}</a>, or the full list of <a href="/services/">payment services</a>.</p>
         <h2>More notes</h2>
         <ul>
           {more.map((m) => <li key={m.slug}><a href={`/blog/${m.slug}/`}>{m.listTitle}</a></li>)}

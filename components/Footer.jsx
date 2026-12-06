@@ -34,6 +34,8 @@ export default function Footer() {
               <li><a href="/blog/">Notes</a></li>
               <li><a href="/about/">About</a></li>
               <li><a href="/stripe-developer/">Hire a Stripe developer</a></li>
+              <li><a href="/stripe-developer/subscriptions/">Stripe subscriptions</a></li>
+              <li><a href="/stripe-developer/stripe-connect/">Stripe Connect</a></li>
               <li><a href="/payment-gateways/">Payment gateway integration</a></li>
               <li><a href="/stripe-errors/">Stripe decline codes</a></li>
               <li><a href="https://github.com/Hanzalah45/stripe-webhook-examples" rel="noopener">Stripe webhook code examples</a></li>
@@ -67,7 +69,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="base">
-          <span>Stripe Certified Professional Developer, credential ID {SITE.certId}. Also Hanzalah M. on Upwork, Hanzalah Sohail on Fiverr and Hanzalah Muhammad Sohail on GitHub.</span>
+          <span>Stripe Professional Payments Developer, credential ID {SITE.certId}. Also Hanzalah M. on Upwork, Hanzalah Sohail on Fiverr and Hanzalah Muhammad Sohail on GitHub.</span>
           <span>Stripe is a trademark of Stripe, Inc. Not affiliated with Stripe.</span>
         </div>
       </div>
