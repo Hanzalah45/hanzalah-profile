@@ -242,7 +242,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .spot p{color:#a3b8ae;font-size:.96rem}
 .spot:hover p{color:var(--white)}
 .spot span{margin-top:auto;font:700 .9rem var(--disp);color:var(--mint)}
-.allrow{display:flex;margin-top:40px}
+.allrow{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
 .services .allrow .btn{color:var(--paper)}
 .services .allrow .btn::before{background:var(--paper)}
 .services .allrow .btn:hover{color:var(--ink);border-color:var(--paper)}
@@ -496,3 +496,11 @@ footer{margin-top:clamp(96px,12vw,184px);background:var(--ink);color:var(--paper
 .tablewrap th,.tablewrap td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid rgba(0,0,0,.08);vertical-align:top}
 .tablewrap th{font-weight:600}
 .tablewrap td:first-child{white-space:nowrap}
+
+/* Payment gateway pages */
+.gw ol{list-style:decimal;padding-left:24px}
+.gw ul{list-style:disc;padding-left:22px}
+.gw li{margin-bottom:8px}
+.gw p{margin-bottom:12px;max-width:48em}
+.gw .faq p{margin-bottom:0}
+.gw .lead{margin-bottom:0}

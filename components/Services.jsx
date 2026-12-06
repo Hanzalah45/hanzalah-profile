@@ -98,7 +98,7 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
-        <Reveal className="allrow"><Magnetic className="btn big" href="/services/">See every service and how I work</Magnetic></Reveal>
+        <Reveal className="allrow"><Magnetic className="btn big" href="/services/">See every service and how I work</Magnetic> <Magnetic className="btn big" href="/payment-gateways/">PayPal, Square, Braintree and more</Magnetic></Reveal>
       </div>
     </section>
   )

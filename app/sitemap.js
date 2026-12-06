@@ -2,12 +2,13 @@ import { SITE_URL } from '@/lib/site'
 import { posts } from '@/lib/posts'
 import { DETAILED } from '@/lib/stripeErrors'
 import { STACKS } from '@/lib/stacks'
+import { GATEWAYS } from '@/lib/gateways'
 
 export const dynamic = 'force-static'
 
 // Pages use PAGES_UPDATED. Change it when page content changes, not on every build, so Google can trust lastmod.
 // Posts use their own "updated" date in lib/posts.js, change it when a post changes.
-const PAGES_UPDATED = '2026-12-04'
+const PAGES_UPDATED = '2026-12-06'
 export default function sitemap() {
   const built = PAGES_UPDATED
   const latestPost = posts.map((p) => p.updated).sort().pop() || built
@@ -18,6 +19,8 @@ export default function sitemap() {
     { url: `${SITE_URL}/stripe-developer/`, lastModified: built },
     { url: `${SITE_URL}/blog/`, lastModified: latestPost },
     ...STACKS.map((x) => ({ url: `${SITE_URL}/stripe-developer/${x.slug}/`, lastModified: built })),
+    { url: `${SITE_URL}/payment-gateways/`, lastModified: built },
+    ...GATEWAYS.map((g) => ({ url: `${SITE_URL}/payment-gateways/${g.slug}/`, lastModified: built })),
     { url: `${SITE_URL}/stripe-errors/`, lastModified: built },
     ...DETAILED.map((d) => ({ url: `${SITE_URL}/stripe-errors/${d.code}/`, lastModified: built })),
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: p.updated })),

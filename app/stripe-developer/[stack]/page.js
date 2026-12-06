@@ -64,7 +64,7 @@ export default async function StackPage({ params }) {
       <Reveal as="ul">{notes.map((n) => <li key={n.slug}><a href={`/blog/${n.slug}/`}>{n.listTitle}</a></li>)}</Reveal>
       <Reveal as="h2" className="sec">Other stacks</Reveal>
       <Reveal as="ul">{STACKS.filter((x) => x.slug !== s.slug).map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
-      <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a> and every <a href="/services/">fixed-price service</a>.</Reveal>
+      <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a>, <a href="/payment-gateways/">PayPal, Square, Braintree and other payment gateways</a>, and every <a href="/services/">fixed-price service</a>.</Reveal>
     </div>
   )
 }
