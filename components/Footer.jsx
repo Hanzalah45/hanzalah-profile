@@ -53,14 +53,20 @@ export default function Footer() {
             <h4>Find me</h4>
             <ul>
               <li><a href={SITE.upwork}>Upwork</a></li>
+              <li><a href={SITE.fiverr}>Fiverr</a></li>
+              <li><a href={SITE.contra}>Contra</a></li>
+              <li><a href={SITE.cert}>Stripe credential</a></li>
               <li><a href={SITE.whatsapp}>WhatsApp</a></li>
               <li><a href={SITE.linkedin}>LinkedIn</a></li>
               <li><a href={SITE.github}>GitHub</a></li>
+              <li><a href={SITE.devto}>DEV</a></li>
+              <li><a href={SITE.hashnode}>Hashnode</a></li>
+              <li><a href={SITE.medium}>Medium</a></li>
             </ul>
           </div>
         </div>
         <div className="base">
-          <span>Also Hanzalah M. on Upwork and Hanzalah Muhammad Sohail on GitHub.</span>
+          <span>Stripe Certified Professional Developer, credential ID {SITE.certId}. Also Hanzalah M. on Upwork, Hanzalah Sohail on Fiverr and Hanzalah Muhammad Sohail on GitHub.</span>
           <span>Stripe is a trademark of Stripe, Inc. Not affiliated with Stripe.</span>
         </div>
       </div>
