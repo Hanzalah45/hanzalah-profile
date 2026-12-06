@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
+import { breadcrumbLd } from '@/lib/jsonld'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
 
@@ -28,6 +29,8 @@ function postLd(p) {
     '@graph': [
       {
         '@type': 'TechArticle',
+        '@id': `${url}#article`,
+        name: p.h1,
         headline: p.h1,
         description: p.description,
         datePublished: p.published || p.updated,
@@ -46,14 +49,6 @@ function postLd(p) {
         },
         publisher: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/' },
       },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
-          { '@type': 'ListItem', position: 2, name: 'Notes', item: '__SITE__/blog/' },
-          { '@type': 'ListItem', position: 3, name: p.listTitle, item: url },
-        ],
-      },
     ],
   }
 }
@@ -66,6 +61,11 @@ export default async function Post({ params }) {
   return (
     <div className="wrap">
       <JsonLd data={postLd(p)} />
+      <JsonLd data={breadcrumbLd([
+        { name: 'Home', url: '__SITE__/' },
+        { name: 'Notes', url: '__SITE__/blog/' },
+        { name: p.listTitle, url: `__SITE__/blog/${p.slug}/` },
+      ])} />
       <article className="post">
         <Reveal as="p" className="kicker" y={10}>{p.kicker}</Reveal>
         <Reveal as="h1" y={22} delay={0.05}>{p.h1}</Reveal>

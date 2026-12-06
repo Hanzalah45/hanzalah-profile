@@ -1,6 +1,7 @@
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { SITE } from '@/lib/site'
+import { breadcrumbLd } from '@/lib/jsonld'
 import { GATEWAYS, GATEWAY_TABLE } from '@/lib/gateways'
 import { STACKS } from '@/lib/stacks'
 
@@ -48,13 +49,6 @@ const ld = {
       ],
     },
     {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
-        { '@type': 'ListItem', position: 2, name: 'Payment gateways', item: '__SITE__/payment-gateways/' },
-      ],
-    },
-    {
       '@type': 'FAQPage',
       mainEntity: FAQS.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     },
@@ -65,6 +59,10 @@ export default function PaymentGateways() {
   return (
     <div className="wrap doc gw">
       <JsonLd data={ld} />
+      <JsonLd data={breadcrumbLd([
+        { name: 'Home', url: '__SITE__/' },
+        { name: 'Payment gateways', url: '__SITE__/payment-gateways/' },
+      ])} />
       <Reveal as="h1" y={24}>Payment gateway integration developer</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
         I am Hanzalah Seikhai. Stripe comes first in my work, and I am a Stripe Certified Professional Developer. I also build and fix PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom gateway integrations inside apps that are already live, so a paid order always reaches your database.
