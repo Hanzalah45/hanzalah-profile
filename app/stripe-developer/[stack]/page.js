@@ -4,6 +4,7 @@ import JsonLd from '@/components/JsonLd'
 import { STACKS } from '@/lib/stacks'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
+import { breadcrumbLd } from '@/lib/jsonld'
 
 export function generateStaticParams() {
   return STACKS.map((s) => ({ stack: s.slug }))
@@ -37,19 +38,16 @@ export default async function StackPage({ params }) {
         areaServed: 'Worldwide',
         provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
       },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
-          { '@type': 'ListItem', position: 2, name: 'Hire a Stripe developer', item: '__SITE__/stripe-developer/' },
-          { '@type': 'ListItem', position: 3, name: s.name, item: `__SITE__/stripe-developer/${s.slug}/` },
-        ],
-      },
     ],
   }
   return (
     <div className="wrap doc">
       <JsonLd data={ld} />
+      <JsonLd data={breadcrumbLd([
+        { name: 'Home', url: '__SITE__/' },
+        { name: 'Hire a Stripe developer', url: '__SITE__/stripe-developer/' },
+        { name: s.name, url: `__SITE__/stripe-developer/${s.slug}/` },
+      ])} />
       <Reveal as="h1" y={24}>Stripe developer for {s.name}</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai. {s.intro}</Reveal>
       <Reveal className="cta" delay={0.12}>

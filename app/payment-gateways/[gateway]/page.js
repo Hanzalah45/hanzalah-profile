@@ -4,6 +4,7 @@ import JsonLd from '@/components/JsonLd'
 import { GATEWAYS } from '@/lib/gateways'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
+import { breadcrumbLd } from '@/lib/jsonld'
 
 export function generateStaticParams() {
   return GATEWAYS.map((g) => ({ gateway: g.slug }))
@@ -41,14 +42,6 @@ export default async function GatewayPage({ params }) {
         provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
       },
       {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
-          { '@type': 'ListItem', position: 2, name: 'Payment gateways', item: '__SITE__/payment-gateways/' },
-          { '@type': 'ListItem', position: 3, name: g.name, item: url },
-        ],
-      },
-      {
         '@type': 'FAQPage',
         mainEntity: g.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
       },
@@ -57,6 +50,11 @@ export default async function GatewayPage({ params }) {
   return (
     <div className="wrap doc gw">
       <JsonLd data={ld} />
+      <JsonLd data={breadcrumbLd([
+        { name: 'Home', url: '__SITE__/' },
+        { name: 'Payment gateways', url: '__SITE__/payment-gateways/' },
+        { name: g.name, url },
+      ])} />
       <Reveal as="h1" y={24}>{g.name} integration developer</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai. {g.intro}</Reveal>
       <Reveal className="cta" delay={0.12}>

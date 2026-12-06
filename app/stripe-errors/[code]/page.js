@@ -3,6 +3,7 @@ import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { DETAILED } from '@/lib/stripeErrors'
 import { SITE } from '@/lib/site'
+import { breadcrumbLd } from '@/lib/jsonld'
 
 export function generateStaticParams() {
   return DETAILED.map((d) => ({ code: d.code }))
@@ -29,6 +30,8 @@ export default async function DeclinePage({ params }) {
     '@graph': [
       {
         '@type': 'TechArticle',
+        '@id': `__SITE__/stripe-errors/${d.code}/#article`,
+        name: d.title,
         headline: d.title,
         url: `__SITE__/stripe-errors/${d.code}/`,
         author: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
@@ -41,19 +44,16 @@ export default async function DeclinePage({ params }) {
           { '@type': 'Question', name: `Should I retry after ${d.code}?`, acceptedAnswer: { '@type': 'Answer', text: d.retry + '.' } },
         ],
       },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: '__SITE__/' },
-          { '@type': 'ListItem', position: 2, name: 'Stripe decline codes', item: '__SITE__/stripe-errors/' },
-          { '@type': 'ListItem', position: 3, name: d.code, item: `__SITE__/stripe-errors/${d.code}/` },
-        ],
-      },
     ],
   }
   return (
     <div className="wrap">
       <JsonLd data={ld} />
+      <JsonLd data={breadcrumbLd([
+        { name: 'Home', url: '__SITE__/' },
+        { name: 'Stripe decline codes', url: '__SITE__/stripe-errors/' },
+        { name: d.code, url: `__SITE__/stripe-errors/${d.code}/` },
+      ])} />
       <article className="post">
         <Reveal as="p" className="kicker" y={10}>Stripe decline code · By Hanzalah Seikhai, Stripe developer</Reveal>
         <Reveal as="h1" y={22} delay={0.05}>{d.title}</Reveal>
