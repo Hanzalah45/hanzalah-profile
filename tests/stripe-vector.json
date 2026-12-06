@@ -1,0 +1,7 @@
+{
+  "note": "Header made by stripe-node webhooks.generateTestHeaderString",
+  "body": "{\n  \"id\": \"evt_1TestVector0001\",\n  \"object\": \"event\",\n  \"api_version\": \"2026-11-17\",\n  \"created\": 1796000000,\n  \"livemode\": false,\n  \"type\": \"invoice.paid\",\n  \"data\": {\n    \"object\": {\n      \"id\": \"in_1Test\",\n      \"object\": \"invoice\",\n      \"amount_paid\": 4900,\n      \"currency\": \"usd\"\n    }\n  }\n}",
+  "secret": "whsec_test_5f2b8a1c9d4e7f60a3b2c1d0e9f8a7b6",
+  "timestamp": 1796000123,
+  "header": "t=1796000123,v1=ac0bbfc61fc292d4ca2f7c7a420c3d4b6f94d2feed570bc887b7f858701359f4"
+}
