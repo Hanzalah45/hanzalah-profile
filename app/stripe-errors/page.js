@@ -4,6 +4,7 @@ import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { DECLINES } from '@/lib/stripeErrors'
 import { SITE } from '@/lib/site'
+import DeclineFinder from '@/components/DeclineFinder'
 
 export const metadata = withSocial({
   title: { absolute: 'Stripe Decline Codes Explained | Hanzalah Seikhai' },
@@ -34,6 +35,10 @@ export default function StripeErrors() {
       <Reveal as="p">
         Find the code in the Stripe Dashboard on the failed payment, or in <code>error.decline_code</code> from the API. Codes such as fraudulent, lost_card and stolen_card should be shown to the customer as a generic decline.
       </Reveal>
+      <Reveal as="p">
+        Getting a webhook error instead of a decline? Use the <a href="/tools/stripe-webhook-signature-checker/">Stripe webhook signature checker</a>.
+      </Reveal>
+      <DeclineFinder codes={DECLINES.map(({ code, meaning, retry, detail }) => ({ code, meaning, retry, detail: !!detail }))} />
       <div className="tablewrap">
         <table>
           <thead><tr><th>Code</th><th>What it means</th><th>Retry?</th></tr></thead>

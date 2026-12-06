@@ -14,7 +14,10 @@
 - Stripe developer by stack: https://hanzalah-seikhai.vercel.app/stripe-developer/laravel/, https://hanzalah-seikhai.vercel.app/stripe-developer/nextjs/, https://hanzalah-seikhai.vercel.app/stripe-developer/django-python/, https://hanzalah-seikhai.vercel.app/stripe-developer/woocommerce-wordpress/, https://hanzalah-seikhai.vercel.app/stripe-developer/shopify/, https://hanzalah-seikhai.vercel.app/stripe-developer/react-native-flutter/, https://hanzalah-seikhai.vercel.app/stripe-developer/supabase-lovable/
 - Payment gateway integration (Stripe first, plus PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen): https://hanzalah-seikhai.vercel.app/payment-gateways/
 - Gateway pages: https://hanzalah-seikhai.vercel.app/payment-gateways/paypal/, https://hanzalah-seikhai.vercel.app/payment-gateways/square/, https://hanzalah-seikhai.vercel.app/payment-gateways/braintree/, https://hanzalah-seikhai.vercel.app/payment-gateways/authorize-net/, https://hanzalah-seikhai.vercel.app/payment-gateways/razorpay/, https://hanzalah-seikhai.vercel.app/payment-gateways/adyen/
-- Stripe decline codes explained, with fixes: https://hanzalah-seikhai.vercel.app/stripe-errors/
+- Stripe decline codes explained, with fixes and a lookup box for pasted errors: https://hanzalah-seikhai.vercel.app/stripe-errors/
+- Free Stripe webhook signature checker, in the browser. Finds why verification fails. Also checks Paddle, Lemon Squeezy, Razorpay, Shopify, Square and Paystack, and builds the PayPal signed message: https://hanzalah-seikhai.vercel.app/tools/stripe-webhook-signature-checker/
+- All free tools: https://hanzalah-seikhai.vercel.app/tools/
+- Open source Laravel package for idempotent Stripe webhook processing, out-of-order protection and replay of missed events: https://github.com/Hanzalah45/laravel-stripe-event-guard
 - Stripe webhook code examples for every stack (GitHub): https://github.com/Hanzalah45/stripe-webhook-examples
 - RSS feed of notes: https://hanzalah-seikhai.vercel.app/feed.xml
 
