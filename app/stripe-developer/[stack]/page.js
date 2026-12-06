@@ -1,3 +1,5 @@
+import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
@@ -15,11 +17,11 @@ export async function generateMetadata({ params }) {
   const s = STACKS.find((x) => x.slug === stack)
   if (!s) return {}
   const title = `Stripe Developer for ${s.name} | Hanzalah Seikhai`
-  return {
+  return withSocial({
     title: { absolute: title.length <= 65 ? title : `Stripe Developer for ${s.name}` },
     description: `Hire Hanzalah Seikhai, a freelance Stripe developer for ${s.name}. Subscriptions, webhooks and payment bug fixes on Upwork.`,
     alternates: { canonical: `/stripe-developer/${s.slug}/` },
-  }
+  })
 }
 
 export default async function StackPage({ params }) {
@@ -36,7 +38,7 @@ export default async function StackPage({ params }) {
         url: `__SITE__/stripe-developer/${s.slug}/`,
         description: s.intro,
         areaServed: 'Worldwide',
-        provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+        provider: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
       },
     ],
   }

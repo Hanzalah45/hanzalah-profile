@@ -1,7 +1,8 @@
+import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
-import { breadcrumbLd } from '@/lib/jsonld'
+import { breadcrumbLd, CREDENTIAL, SAME_AS } from '@/lib/jsonld'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
 
@@ -13,13 +14,12 @@ export async function generateMetadata({ params }) {
   const { slug } = await params
   const p = posts.find((x) => x.slug === slug)
   if (!p) return {}
-  return {
+  return withSocial({
     title: { absolute: p.title },
     description: p.description,
     alternates: { canonical: `/blog/${slug}/` },
     authors: [{ name: 'Hanzalah Seikhai', url: '/about/' }],
-    openGraph: { type: 'article', title: p.title, description: p.description, url: `/blog/${slug}/`, publishedTime: p.updated, authors: ['Hanzalah Seikhai'] },
-  }
+  }, { type: 'article', publishedTime: p.published || p.updated, modifiedTime: p.updated, authors: ['Hanzalah Seikhai'] })
 }
 
 function postLd(p) {
@@ -37,17 +37,19 @@ function postLd(p) {
         dateModified: p.updated,
         mainEntityOfPage: url,
         url,
-        image: '__SITE__/og.jpg',
+        image: '__SITE__/og-card.jpg',
         inLanguage: 'en',
         about: ['Stripe', 'Payment integration'],
         author: {
           '@type': 'Person',
+          '@id': '__SITE__/#person',
           name: 'Hanzalah Seikhai',
-          url: '__SITE__/about/',
-          jobTitle: 'Stripe Developer',
-          sameAs: [SITE.upwork, SITE.linkedin, SITE.github],
+          url: '__SITE__/',
+          jobTitle: 'Stripe Certified Professional Developer',
+          hasCredential: CREDENTIAL,
+          sameAs: SAME_AS,
         },
-        publisher: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/' },
+        publisher: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/' },
       },
     ],
   }

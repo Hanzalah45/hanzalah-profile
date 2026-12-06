@@ -5,6 +5,7 @@ import Footer from '@/components/Footer'
 import Fab from '@/components/Fab'
 import Cursor from '@/components/Cursor'
 import { SITE_URL, TITLE, DESCRIPTION } from '@/lib/site'
+import { OG_IMAGE } from '@/lib/seo'
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -17,9 +18,13 @@ export const metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: '/',
-    images: [{ url: '/og.jpg', width: 1100, height: 1365, alt: 'Hanzalah Seikhai, Stripe developer' }],
+    locale: 'en_US',
+    images: [OG_IMAGE],
   },
-  twitter: { card: 'summary_large_image' },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [OG_IMAGE.url] },
+  authors: [{ name: 'Hanzalah Seikhai', url: SITE_URL + '/about/' }],
+  creator: 'Hanzalah Seikhai',
+  category: 'technology',
   robots: { index: true, follow: true },
   verification: { google: 'kd9S4SPVNPCU-o4z0JK72I5DXgogPL6c2y_OHaUVvx0' },
 }
