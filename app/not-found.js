@@ -1,6 +1,6 @@
 import { Reveal } from '@/components/Motion'
 
-export const metadata = { title: 'Page not found', robots: { index: false } }
+export const metadata = { title: 'Page not found', alternates: { canonical: null }, robots: { index: false } }
 
 export default function NotFound() {
   return (

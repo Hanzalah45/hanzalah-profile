@@ -1,18 +1,20 @@
+import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
-import { servicesLd } from '@/lib/jsonld'
+import { servicesLd, breadcrumbLd } from '@/lib/jsonld'
 import { ALL_SERVICES, AROUND, STEPS, FAQ, SITE } from '@/lib/site'
 
-export const metadata = {
+export const metadata = withSocial({
   title: 'Stripe Development Services',
   description: 'Stripe webhook and payment bug fixes, subscription billing, Stripe Connect, PayPal and custom gateways in Laravel, PHP and Node.js apps. Fixed-price on Upwork.',
   alternates: { canonical: '/services/' },
-}
+})
 
 export default function Services() {
   return (
     <div className="wrap doc">
       {servicesLd.map((l, i) => <JsonLd key={i} data={l} />)}
+      <JsonLd data={breadcrumbLd([{ name: 'Home', url: '__SITE__/' }, { name: 'Services', url: '__SITE__/services/' }])} />
       <Reveal as="h1" y={24}>Stripe development services</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
         I fix and build Stripe, PayPal and custom payment gateway integrations inside existing Laravel, PHP, Node.js and React apps. Each service below is a fixed-price listing on Upwork.

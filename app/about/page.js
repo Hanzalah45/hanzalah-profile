@@ -1,35 +1,33 @@
+import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
+import { PERSON, breadcrumbLd } from '@/lib/jsonld'
 import { SITE } from '@/lib/site'
 import { posts } from '@/lib/posts'
 
-export const metadata = {
+export const metadata = withSocial({
   title: { absolute: 'About Hanzalah Seikhai, Stripe Developer' },
   description: 'Hanzalah Seikhai is a Stripe and payment integration developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Hire on Upwork.',
   alternates: { canonical: '/about/' },
-}
+})
 
-const ld = {
-  '@context': 'https://schema.org',
-  '@type': 'ProfilePage',
-  url: '__SITE__/about/',
-  mainEntity: {
-    '@type': 'Person',
-    name: 'Hanzalah Seikhai',
-    alternateName: ['Hanzalah M.', 'Hanzalah Muhammad Sohail'],
-    jobTitle: 'Stripe Developer and Payment Integration Developer',
-    url: '__SITE__/',
-    image: '__SITE__/og.jpg',
-    worksFor: { '@type': 'Organization', name: 'CoreHives', url: 'https://corehives.com' },
-    knowsAbout: ['Stripe', 'Stripe Billing', 'Stripe Checkout', 'Stripe Connect', 'Stripe webhooks', 'Laravel Cashier', 'PayPal', 'Square', 'Braintree', 'Authorize.Net', 'Razorpay', 'Laravel', 'PHP', 'Node.js', 'React', 'Next.js', 'Python', 'Django', 'FastAPI', 'WooCommerce', 'Shopify', 'Supabase', 'React Native', 'Flutter'],
-    sameAs: [SITE.upwork, SITE.linkedin, SITE.github],
+const ld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    '@id': '__SITE__/about/#profile',
+    url: '__SITE__/about/',
+    name: 'About Hanzalah Seikhai, Stripe Certified Professional Developer',
+    dateModified: '2026-12-06',
+    mainEntity: PERSON,
   },
-}
+  breadcrumbLd([{ name: 'Home', url: '__SITE__/' }, { name: 'About', url: '__SITE__/about/' }]),
+]
 
 export default function About() {
   return (
     <div className="wrap doc">
-      <JsonLd data={ld} />
+      {ld.map((l, i) => <JsonLd key={i} data={l} />)}
       <Reveal as="h1" y={24}>Hanzalah Seikhai, Stripe developer</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
         I fix and build Stripe payments inside apps that are already live: subscriptions that do not renew, webhooks that fail, orders stuck on pending, double charges, and marketplace payouts with Stripe Connect.
@@ -52,7 +50,7 @@ export default function About() {
 
       <Reveal as="h2" className="sec">Hire me</Reveal>
       <Reveal as="p">
-        The easiest way is through my <a href={SITE.upwork}>Upwork profile</a>, where the reviews are and where a fixed-price milestone keeps your payment held until you approve the work. Each fixed-price Stripe service is listed on the <a href="/services/">services page</a>. I am also on <a href={SITE.linkedin}>LinkedIn</a> and <a href={SITE.github}>GitHub</a>.
+        The easiest way is through my <a href={SITE.upwork}>Upwork profile</a>, where the reviews are and where a fixed-price milestone keeps your payment held until you approve the work. Each fixed-price Stripe service is listed on the <a href="/services/">services page</a>. I am also on <a href={SITE.fiverr}>Fiverr</a>, <a href={SITE.contra}>Contra</a>, <a href={SITE.github}>GitHub</a>, <a href={SITE.linkedin}>LinkedIn</a>, <a href={SITE.devto}>DEV</a>, <a href={SITE.hashnode}>Hashnode</a> and <a href={SITE.medium}>Medium</a>.
       </Reveal>
 
       <Reveal as="h2" className="sec">Notes</Reveal>

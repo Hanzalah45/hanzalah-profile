@@ -1,3 +1,5 @@
+import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
@@ -15,11 +17,11 @@ export async function generateMetadata({ params }) {
   const g = GATEWAYS.find((x) => x.slug === gateway)
   if (!g) return {}
   const title = `${g.name} Integration Developer for Hire | Hanzalah Seikhai`
-  return {
+  return withSocial({
     title: { absolute: title.length <= 65 ? title : `${g.name} Integration Developer for Hire` },
     description: g.desc,
     alternates: { canonical: `/payment-gateways/${g.slug}/` },
-  }
+  })
 }
 
 export default async function GatewayPage({ params }) {
@@ -39,7 +41,7 @@ export default async function GatewayPage({ params }) {
         url,
         description: g.intro,
         areaServed: 'Worldwide',
-        provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+        provider: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
       },
       {
         '@type': 'FAQPage',

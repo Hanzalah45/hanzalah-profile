@@ -1,6 +1,6 @@
 import { Reveal } from '@/components/Motion'
 
-export const metadata = { title: 'Message sent', robots: { index: false, follow: false } }
+export const metadata = { title: 'Message sent', alternates: { canonical: null }, robots: { index: false, follow: false } }
 
 export default function Thanks() {
   return (

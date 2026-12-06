@@ -1,20 +1,24 @@
+import { CREDENTIAL, SAME_AS, breadcrumbLd } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { DECLINES } from '@/lib/stripeErrors'
 import { SITE } from '@/lib/site'
 
-export const metadata = {
+export const metadata = withSocial({
   title: { absolute: 'Stripe Decline Codes Explained, With Fixes | Hanzalah Seikhai' },
   description: 'Every Stripe card decline code in plain words: what it means, whether to retry, and what to show the customer. By Stripe developer Hanzalah Seikhai.',
   alternates: { canonical: '/stripe-errors/' },
-}
+})
 
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
   headline: 'Stripe decline codes explained, with fixes',
+  name: 'Stripe decline codes explained, with fixes',
+  image: '__SITE__/og-card.jpg',
   url: '__SITE__/stripe-errors/',
-  author: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+  author: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
   about: ['Stripe', 'Stripe decline codes', 'Card payments'],
 }
 
@@ -22,6 +26,7 @@ export default function StripeErrors() {
   return (
     <div className="wrap doc">
       <JsonLd data={ld} />
+      <JsonLd data={breadcrumbLd([{ name: 'Home', url: '__SITE__/' }, { name: 'Stripe decline codes', url: '__SITE__/stripe-errors/' }])} />
       <Reveal as="h1" y={24}>Stripe decline codes, explained</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
         When a Stripe card payment fails, the error carries a decline_code. This is what each one means in plain words, whether a retry can work, and what to do in your code. The most common ones have their own page with fixes.

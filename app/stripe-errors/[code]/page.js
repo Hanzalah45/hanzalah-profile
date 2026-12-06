@@ -1,3 +1,5 @@
+import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
@@ -13,11 +15,11 @@ export async function generateMetadata({ params }) {
   const { code } = await params
   const d = DETAILED.find((x) => x.code === code)
   if (!d) return {}
-  return {
+  return withSocial({
     title: { absolute: d.title.length > 65 ? `Stripe ${d.code}: meaning, retry and fix` : d.title },
     description: [`Stripe ${d.code}: ${d.meaning} Why it happens, whether to retry, and the fix in your code.`, `Stripe ${d.code}: ${d.meaning} What to do and whether to retry.`, `Stripe ${d.code}: ${d.meaning}`].find((t) => t.length <= 158),
     alternates: { canonical: `/stripe-errors/${d.code}/` },
-  }
+  })
 }
 
 export default async function DeclinePage({ params }) {
@@ -34,7 +36,7 @@ export default async function DeclinePage({ params }) {
         name: d.title,
         headline: d.title,
         url: `__SITE__/stripe-errors/${d.code}/`,
-        author: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+        author: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
         about: ['Stripe', d.code],
       },
       {

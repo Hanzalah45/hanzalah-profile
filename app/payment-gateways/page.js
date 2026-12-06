@@ -1,3 +1,5 @@
+import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
 import { SITE } from '@/lib/site'
@@ -5,11 +7,11 @@ import { breadcrumbLd } from '@/lib/jsonld'
 import { GATEWAYS, GATEWAY_TABLE } from '@/lib/gateways'
 import { STACKS } from '@/lib/stacks'
 
-export const metadata = {
+export const metadata = withSocial({
   title: { absolute: 'Payment Gateway Integration Developer | Hanzalah Seikhai' },
   description: 'Stripe first, plus PayPal, Square, Braintree, Authorize.Net, Razorpay and Adyen. A payment gateway integration developer for apps that are already live.',
   alternates: { canonical: '/payment-gateways/' },
-}
+})
 
 const BLURB = {
   paypal: 'Orders API checkout, capture on the server, webhooks and subscriptions.',
@@ -38,7 +40,7 @@ const ld = {
       url: '__SITE__/payment-gateways/',
       description: 'Stripe, PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and custom payment gateway integrations built or repaired inside live apps.',
       areaServed: 'Worldwide',
-      provider: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
+      provider: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
     },
     {
       '@type': 'ItemList',
