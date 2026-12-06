@@ -13,7 +13,7 @@ export default function sitemap() {
   const built = PAGES_UPDATED
   const latestPost = posts.map((p) => p.updated).sort().pop() || built
   return [
-    { url: `${SITE_URL}/`, lastModified: built },
+    { url: `${SITE_URL}/`, lastModified: '2026-12-07' },
     { url: `${SITE_URL}/services/`, lastModified: built },
     { url: `${SITE_URL}/about/`, lastModified: built },
     { url: `${SITE_URL}/stripe-developer/`, lastModified: built },
