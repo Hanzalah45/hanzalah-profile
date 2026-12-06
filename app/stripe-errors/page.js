@@ -6,7 +6,7 @@ import { DECLINES } from '@/lib/stripeErrors'
 import { SITE } from '@/lib/site'
 
 export const metadata = withSocial({
-  title: { absolute: 'Stripe Decline Codes Explained, With Fixes | Hanzalah Seikhai' },
+  title: { absolute: 'Stripe Decline Codes Explained | Hanzalah Seikhai' },
   description: 'Every Stripe card decline code in plain words: what it means, whether to retry, and what to show the customer. By Stripe developer Hanzalah Seikhai.',
   alternates: { canonical: '/stripe-errors/' },
 })

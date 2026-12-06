@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   if (!s) return {}
   const title = `Stripe Developer for ${s.name} | Hanzalah Seikhai`
   return withSocial({
-    title: { absolute: title.length <= 65 ? title : `Stripe Developer for ${s.name}` },
+    title: { absolute: s.metaTitle || (title.length <= 60 ? title : `Stripe Developer for ${s.name}`) },
     description: `Hire Hanzalah Seikhai, a freelance Stripe developer for ${s.name}. Subscriptions, webhooks and payment bug fixes on Upwork.`,
     alternates: { canonical: `/stripe-developer/${s.slug}/` },
   })
@@ -80,6 +80,7 @@ export default async function StackPage({ params }) {
       </div>
       <Reveal as="h2" className="sec">Other stacks</Reveal>
       <Reveal as="ul">{STACKS.filter((x) => x.slug !== s.slug).map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
+      <Reveal as="p">By job: <a href="/stripe-developer/subscriptions/">Stripe subscription developer</a> and <a href="/stripe-developer/stripe-connect/">Stripe Connect developer</a>.</Reveal>
       <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a>, <a href="/payment-gateways/">PayPal, Square, Braintree and other payment gateways</a>, and every <a href="/services/">fixed-price service</a>.</Reveal>
     </div>
   )
