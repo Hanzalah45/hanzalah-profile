@@ -1,19 +1,22 @@
+import { CREDENTIAL, SAME_AS, breadcrumbLd } from '@/lib/jsonld'
+import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
-import { SITE, ALL_SERVICES } from '@/lib/site'
+import { SITE, ALL_SERVICES, WORK } from '@/lib/site'
 import { posts } from '@/lib/posts'
 import { STACKS } from '@/lib/stacks'
 import { GATEWAYS } from '@/lib/gateways'
 
-export const metadata = {
-  title: { absolute: 'Freelance Stripe Developer for Hire | Hanzalah Seikhai' },
-  description: 'Hire a freelance Stripe and payment developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
+export const metadata = withSocial({
+  title: { absolute: 'Stripe Certified Developer for Hire | Hanzalah Seikhai' },
+  description: 'Hire a Stripe Certified Professional Developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
   alternates: { canonical: '/stripe-developer/' },
-}
+})
 
 const FAQS = [
   ['What does a Stripe developer do?', 'A Stripe developer connects Stripe to your app and keeps it in sync: Checkout or a custom payment form, subscriptions and renewals, the Customer Portal, Stripe Connect payouts for marketplaces, and the webhooks that update orders and access when a payment succeeds or fails.'],
   ['Can you fix Stripe in an app another developer built?', 'Yes. Most of my work is inside existing Laravel, PHP, Node.js, React and Next.js apps, including half finished builds and apps started with AI tools such as Lovable or Replit.'],
+  ['Are you certified by Stripe?', 'Yes. I am a Stripe Certified Professional Developer, credential ID 202677013, issued on 4 December 2026 after an exam and an integration coding challenge. Anyone can check the credential on the Stripe certification site.'],
   ['How do I hire you?', 'Through Upwork. Each Stripe service is a fixed-price listing, and on a fixed-price contract Upwork holds the payment until you approve the work.'],
   ['What do you need to start?', 'The Stripe error or webhook delivery log, or two lines on what is going wrong, plus your stack. I reply with the first thing I would check.'],
   ['Do you work with PayPal and other gateways too?', 'Yes. PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and local gateways with only an API, always confirmed on the server so a paid order is never lost. Each one has its own page under payment gateways.'],
@@ -30,10 +33,13 @@ const ld = {
       image: '__SITE__/og.jpg',
       description: 'Freelance Stripe developer for subscriptions, Checkout, Stripe Connect, webhooks and payment bug fixes in Laravel, PHP, Node.js and React apps.',
       areaServed: 'Worldwide',
-      founder: { '@type': 'Person', name: 'Hanzalah Seikhai', url: '__SITE__/about/', sameAs: [SITE.upwork, SITE.linkedin, SITE.github] },
-      sameAs: [SITE.upwork],
-      knowsAbout: ['Stripe', 'Stripe Billing', 'Stripe Checkout', 'Stripe Connect', 'Stripe webhooks', 'Laravel Cashier', 'PayPal'],
+      '@id': '__SITE__/stripe-developer/#service',
+      telephone: SITE.phone,
+      founder: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
+      sameAs: SAME_AS,
+      knowsAbout: ['Stripe', 'Stripe Billing', 'Stripe Checkout', 'Stripe Connect', 'Stripe webhooks', 'Laravel Cashier', 'PayPal', 'Square', 'Braintree', 'Authorize.Net', 'Razorpay', 'Adyen'],
     },
+    breadcrumbLd([{ name: 'Home', url: '__SITE__/' }, { name: 'Stripe developer for hire', url: '__SITE__/stripe-developer/' }]),
     {
       '@type': 'FAQPage',
       mainEntity: FAQS.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
@@ -45,7 +51,7 @@ export default function StripeDeveloper() {
   return (
     <div className="wrap doc">
       <JsonLd data={ld} />
-      <Reveal as="h1" y={24}>Freelance Stripe developer for hire</Reveal>
+      <Reveal as="h1" y={24}>Stripe certified developer for hire</Reveal>
       <Reveal as="p" className="lead" delay={0.08}>
         I am Hanzalah Seikhai. I fix and build Stripe and other payment integrations in apps that are already live, on any stack: Laravel and PHP, Node.js and Next.js, Python with Django or FastAPI, WordPress and WooCommerce, Shopify, and React Native or Flutter apps. Subscriptions that do not renew, webhooks that fail, orders stuck on pending, double charges, and Stripe Connect payouts.
       </Reveal>
@@ -62,6 +68,17 @@ export default function StripeDeveloper() {
         <li>Stripe subscription billing on eCert during a Symfony to Laravel migration.</li>
         <li>Stripe Connect that holds funds until an offer is accepted on HealthCareTalentLink.</li>
       </Reveal>
+
+      <Reveal as="h2" className="sec">Check the Stripe certification yourself</Reveal>
+      <Reveal as="p">
+        The Stripe Certified Professional Developer credential is issued by Stripe after a timed exam and a coding challenge on a real integration. My credential ID is {SITE.certId}. Open the <a href={SITE.cert}>credential page</a> to see the name and the issue date. Ask any Stripe developer you are comparing for the same link.
+      </Reveal>
+
+      <Reveal as="h2" className="sec">Payment work on live projects</Reveal>
+      <Reveal as="ul">
+        {WORK.map((w) => <li key={w.title}><b>{w.title}</b>: {w.text}. {w.result}.</li>)}
+      </Reveal>
+      <Reveal as="p">Screens and client quotes for each project are in <a href="/#work">recent work</a> on the home page.</Reveal>
 
       <Reveal as="h2" className="sec">Fixed-price Stripe services</Reveal>
       <div className="svc">
