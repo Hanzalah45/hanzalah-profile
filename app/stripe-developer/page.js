@@ -63,7 +63,7 @@ export default function StripeDeveloper() {
       <Reveal as="h2" className="sec">Proof</Reveal>
       <Reveal as="ul">
         <li><a href={SITE.cert}>{SITE.certName}</a>: certified by Stripe after an exam and an integration coding challenge (credential 202677013, issued 4 December 2026).</li>
-        <li>50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, plus three client video testimonials on the <a href="/#clients">home page</a>.</li>
+        <li>50+ jobs completed and 35+ client reviews on my <a href={SITE.upwork}>Upwork profile for Stripe, webhook and payment integration work</a>, plus three client video testimonials on the <a href="/#clients">home page</a>.</li>
         <li>Stripe recurring billing and a pricing engine on the ProStart Leasing lease-to-own portal.</li>
         <li>Stripe subscription billing on eCert during a Symfony to Laravel migration.</li>
         <li>Stripe Connect that holds funds until an offer is accepted on HealthCareTalentLink.</li>
