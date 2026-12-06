@@ -40,6 +40,10 @@ export default async function StackPage({ params }) {
         areaServed: 'Worldwide',
         provider: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/', hasCredential: CREDENTIAL, sameAs: SAME_AS },
       },
+      {
+        '@type': 'FAQPage',
+        mainEntity: s.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      },
     ],
   }
   return (
@@ -58,10 +62,22 @@ export default async function StackPage({ params }) {
       </Reveal>
       <Reveal as="h2" className="sec">What I do in {s.name}</Reveal>
       <Reveal as="ul">{s.points.map((p) => <li key={p}>{p}</li>)}</Reveal>
+      <Reveal as="h2" className="sec">{s.name} problems I fix</Reveal>
+      <div className="faq">
+        {s.problems.map(([t, p]) => (
+          <Reveal key={t}><h3>{t}</h3><p>{p}</p></Reveal>
+        ))}
+      </div>
       <Reveal as="h2" className="sec">Proof</Reveal>
       <Reveal as="p"><a href={SITE.cert}>{SITE.certName}</a>. 50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, three client video testimonials on the <a href="/#clients">home page</a>, and case studies in the <a href="/#work">work section</a>.</Reveal>
       <Reveal as="h2" className="sec">Related notes</Reveal>
       <Reveal as="ul">{notes.map((n) => <li key={n.slug}><a href={`/blog/${n.slug}/`}>{n.listTitle}</a></li>)}</Reveal>
+      <Reveal as="h2" className="sec">Questions</Reveal>
+      <div className="faq">
+        {s.faqs.map(([q, a]) => (
+          <Reveal key={q}><h3>{q}</h3><p>{a}</p></Reveal>
+        ))}
+      </div>
       <Reveal as="h2" className="sec">Other stacks</Reveal>
       <Reveal as="ul">{STACKS.filter((x) => x.slug !== s.slug).map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
       <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a>, <a href="/payment-gateways/">PayPal, Square, Braintree and other payment gateways</a>, and every <a href="/services/">fixed-price service</a>.</Reveal>

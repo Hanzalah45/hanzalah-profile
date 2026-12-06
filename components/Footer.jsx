@@ -58,10 +58,11 @@ export default function Footer() {
               <li><a href={SITE.cert}>Stripe credential</a></li>
               <li><a href={SITE.whatsapp}>WhatsApp</a></li>
               <li><a href={SITE.linkedin}>LinkedIn</a></li>
-              <li><a href={SITE.github}>GitHub</a></li>
-              <li><a href={SITE.devto}>DEV</a></li>
-              <li><a href={SITE.hashnode}>Hashnode</a></li>
-              <li><a href={SITE.medium}>Medium</a></li>
+              <li><a href={SITE.github} rel="me">GitHub</a></li>
+              <li><a href={SITE.x} rel="me">X</a></li>
+              <li><a href={SITE.devto} rel="me">DEV</a></li>
+              <li><a href={SITE.hashnode} rel="me">Hashnode</a></li>
+              <li><a href={SITE.medium} rel="me">Medium</a></li>
             </ul>
           </div>
         </div>
