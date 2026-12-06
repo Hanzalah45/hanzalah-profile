@@ -10,6 +10,8 @@
 - About page: https://hanzalah-seikhai.vercel.app/about/
 - Hire page: https://hanzalah-seikhai.vercel.app/stripe-developer/
 - Stripe developer by stack: https://hanzalah-seikhai.vercel.app/stripe-developer/laravel/, https://hanzalah-seikhai.vercel.app/stripe-developer/nextjs/, https://hanzalah-seikhai.vercel.app/stripe-developer/django-python/, https://hanzalah-seikhai.vercel.app/stripe-developer/woocommerce-wordpress/, https://hanzalah-seikhai.vercel.app/stripe-developer/shopify/, https://hanzalah-seikhai.vercel.app/stripe-developer/react-native-flutter/, https://hanzalah-seikhai.vercel.app/stripe-developer/supabase-lovable/
+- Payment gateway integration (Stripe first, plus PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen): https://hanzalah-seikhai.vercel.app/payment-gateways/
+- Gateway pages: https://hanzalah-seikhai.vercel.app/payment-gateways/paypal/, https://hanzalah-seikhai.vercel.app/payment-gateways/square/, https://hanzalah-seikhai.vercel.app/payment-gateways/braintree/, https://hanzalah-seikhai.vercel.app/payment-gateways/authorize-net/, https://hanzalah-seikhai.vercel.app/payment-gateways/razorpay/, https://hanzalah-seikhai.vercel.app/payment-gateways/adyen/
 - Stripe decline codes explained, with fixes: https://hanzalah-seikhai.vercel.app/stripe-errors/
 - Stripe webhook code examples for every stack (GitHub): https://github.com/Hanzalah45/stripe-webhook-examples
 - RSS feed of notes: https://hanzalah-seikhai.vercel.app/feed.xml
@@ -38,6 +40,7 @@
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
 
 ## Notes on Stripe and payment problems
+- [Stripe vs PayPal vs Square vs Braintree](https://hanzalah-seikhai.vercel.app/blog/stripe-vs-paypal-square-braintree/): Five questions that decide which gateway fits, and what is the same on all of them.
 - [Save a card and charge later](https://hanzalah-seikhai.vercel.app/blog/stripe-save-card-charge-later-setupintent/): SetupIntent, off-session charges and 3D Secure.
 - [Stripe Customer Portal setup](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-portal-setup/): Configuration, sessions and the webhooks that keep access in sync.
 - [Stripe free trial subscriptions](https://hanzalah-seikhai.vercel.app/blog/stripe-free-trial-subscription/): Trials in Checkout, no-card trials and the end of trial.

@@ -3,6 +3,7 @@ import JsonLd from '@/components/JsonLd'
 import { SITE, ALL_SERVICES } from '@/lib/site'
 import { posts } from '@/lib/posts'
 import { STACKS } from '@/lib/stacks'
+import { GATEWAYS } from '@/lib/gateways'
 
 export const metadata = {
   title: { absolute: 'Freelance Stripe Developer for Hire | Hanzalah Seikhai' },
@@ -15,7 +16,7 @@ const FAQS = [
   ['Can you fix Stripe in an app another developer built?', 'Yes. Most of my work is inside existing Laravel, PHP, Node.js, React and Next.js apps, including half finished builds and apps started with AI tools such as Lovable or Replit.'],
   ['How do I hire you?', 'Through Upwork. Each Stripe service is a fixed-price listing, and on a fixed-price contract Upwork holds the payment until you approve the work.'],
   ['What do you need to start?', 'The Stripe error or webhook delivery log, or two lines on what is going wrong, plus your stack. I reply with the first thing I would check.'],
-  ['Do you work with PayPal and other gateways too?', 'Yes. PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and local gateways with only an API, always confirmed on the server so a paid order is never lost.'],
+  ['Do you work with PayPal and other gateways too?', 'Yes. PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and local gateways with only an API, always confirmed on the server so a paid order is never lost. Each one has its own page under payment gateways.'],
   ['Which stacks do you work in?', 'Laravel and PHP, Node.js, Next.js and React, Python with Django or FastAPI, WordPress and WooCommerce, Shopify, and mobile apps in React Native or Flutter.'],
 ]
 
@@ -75,6 +76,10 @@ export default function StripeDeveloper() {
 
       <Reveal as="h2" className="sec">By stack</Reveal>
       <Reveal as="ul">{STACKS.map((x) => <li key={x.slug}><a href={`/stripe-developer/${x.slug}/`}>Stripe developer for {x.name}</a></li>)}</Reveal>
+
+      <Reveal as="h2" className="sec">Other payment gateways</Reveal>
+      <Reveal as="p">Stripe is my main work. I also build and fix other gateways, and I can add one next to Stripe or help you move between them. See the <a href="/payment-gateways/">payment gateway integration overview</a>.</Reveal>
+      <Reveal as="ul">{GATEWAYS.map((g) => <li key={g.slug}><a href={`/payment-gateways/${g.slug}/`}>{g.name} integration developer</a></li>)}</Reveal>
 
       <Reveal as="h2" className="sec">Notes on Stripe problems</Reveal>
       <Reveal as="ul">
