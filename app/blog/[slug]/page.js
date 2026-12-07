@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import { breadcrumbLd, CREDENTIAL, SAME_AS } from '@/lib/jsonld'
 import { posts } from '@/lib/posts'
 import { SITE } from '@/lib/site'
-import { topicOf, relatedPosts } from '@/lib/topics'
+import { topicOf, relatedPosts, stackOf } from '@/lib/topics'
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }))
@@ -52,6 +52,11 @@ function postLd(p) {
         },
         publisher: { '@type': 'Person', '@id': '__SITE__/#person', name: 'Hanzalah Seikhai', url: '__SITE__/' },
       },
+      ...(p.faq ? [{
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      }] : []),
     ],
   }
 }
@@ -62,6 +67,7 @@ export default async function Post({ params }) {
   if (!p) notFound()
   const more = relatedPosts(slug, posts)
   const hire = topicOf(slug).hire
+  const stack = stackOf(slug)
   return (
     <div className="wrap">
       <JsonLd data={postLd(p)} />
@@ -74,10 +80,17 @@ export default async function Post({ params }) {
         <Reveal as="p" className="kicker" y={10}>{p.kicker}</Reveal>
         <Reveal as="h1" y={22} delay={0.05}>{p.h1}</Reveal>
         <Reveal delay={0.12} dangerouslySetInnerHTML={{ __html: p.html }} />
+        {p.faq && (
+          <>
+            <h2>Questions and answers</h2>
+            {p.faq.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}
+            {p.sources && <p className="kicker">Sources: {p.sources.map((x) => <a key={x.url} href={x.url} rel="noopener">{x.label}</a>)}</p>}
+          </>
+        )}
         <Reveal as="p" className="kicker">
           Written by <a href="/about/">Hanzalah Seikhai</a>, Stripe developer. Hire me on <a href={SITE.upwork}>Upwork</a>.
         </Reveal>
-        <p>Need this fixed or built in your app? See my page as a <a href={hire.href}>{hire.label}</a>, or the full list of <a href="/services/">payment services</a>.</p>
+        <p>Need this fixed or built in your app? You can <a href="/stripe-developer/">hire a Stripe developer</a> here, see my page as a <a href={hire.href}>{hire.label}</a>, read about <a href={stack.href}>{stack.label}</a>, or browse the full list of <a href="/services/">payment services</a>.</p>
         <h2>More notes</h2>
         <ul>
           {more.map((m) => <li key={m.slug}><a href={`/blog/${m.slug}/`}>{m.listTitle}</a></li>)}
