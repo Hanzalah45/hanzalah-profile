@@ -6,7 +6,7 @@ import { breadcrumbLd, personRef } from '@/lib/jsonld'
 
 export const metadata = withSocial({
   title: 'Notes on Stripe payment bugs',
-  description: 'Notes on Stripe webhooks, subscriptions, Connect, decline codes and PayPal by Stripe Professional Payments Developer Hanzalah Seikhai, with checks in order.',
+  description: 'Notes on Stripe webhooks, subscriptions, Connect, decline codes and PayPal by Stripe Professional Payments and Billing Developer Hanzalah Seikhai, with checks in order.',
   alternates: { canonical: '/blog/' },
 })
 

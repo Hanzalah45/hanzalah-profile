@@ -9,14 +9,14 @@ import { GATEWAYS } from '@/lib/gateways'
 
 export const metadata = withSocial({
   title: { absolute: 'Stripe Certified Developer for Hire | Hanzalah Seikhai' },
-  description: 'Hire a Stripe Professional Payments Developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
+  description: 'Hire a Stripe Professional Payments and Billing Developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
   alternates: { canonical: '/stripe-developer/' },
 })
 
 const FAQS = [
   ['What does a Stripe developer do?', 'A Stripe developer connects Stripe to your app and keeps it in sync: Checkout or a custom payment form, subscriptions and renewals, the Customer Portal, Stripe Connect payouts for marketplaces, and the webhooks that update orders and access when a payment succeeds or fails.'],
   ['Can you fix Stripe in an app another developer built?', 'Yes. Most of my work is inside existing Laravel, PHP, Node.js, React and Next.js apps, including half finished builds and apps started with AI tools such as Lovable or Replit.'],
-  ['Are you certified by Stripe?', 'Yes. I am a Stripe Professional Payments Developer, credential ID 202677013, issued on 4 December 2026 after an exam and an integration coding challenge. Anyone can check the credential on the Stripe certification site.'],
+  ['Are you certified by Stripe?', 'Yes. I hold two Stripe certifications. Stripe Professional Payments Developer, credential ID 202677013, was issued on 4 December 2026 after an exam and an integration coding challenge. Stripe Professional Billing Developer, credential ID 203051883, was issued on 7 December 2026 after an integration coding challenge on Stripe Billing. Anyone can check both credentials on the Stripe certification site.'],
   ['How do I hire you?', 'Through Upwork. Each Stripe service is a fixed-price listing, and on a fixed-price contract Upwork holds the payment until you approve the work.'],
   ['What do you need to start?', 'The Stripe error or webhook delivery log, or two lines on what is going wrong, plus your stack. I reply with the first thing I would check.'],
   ['Do you work with PayPal and other gateways too?', 'Yes. PayPal, Square, Braintree, Authorize.Net, Razorpay, Adyen and local gateways with only an API, always confirmed on the server so a paid order is never lost. Each one has its own page under payment gateways.'],
@@ -63,6 +63,7 @@ export default function StripeDeveloper() {
       <Reveal as="h2" className="sec">Proof</Reveal>
       <Reveal as="ul">
         <li><a href={SITE.cert}>{SITE.certName}</a>: certified by Stripe after an exam and an integration coding challenge (credential 202677013, issued 4 December 2026).</li>
+        <li><a href={SITE.certBilling}>{SITE.certBillingName}</a>: certified by Stripe after an integration coding challenge on subscriptions and recurring billing (credential 203051883, issued 7 December 2026).</li>
         <li>50+ jobs completed and 35+ client reviews on my <a href={SITE.upwork}>Upwork profile for Stripe, webhook and payment integration work</a>, plus three client video testimonials on the <a href="/#clients">home page</a>.</li>
         <li>Stripe recurring billing and a pricing engine on the ProStart Leasing lease-to-own portal.</li>
         <li>Stripe subscription billing on eCert during a Symfony to Laravel migration.</li>
@@ -71,7 +72,7 @@ export default function StripeDeveloper() {
 
       <Reveal as="h2" className="sec">Check the Stripe certification yourself</Reveal>
       <Reveal as="p">
-        The Stripe Professional Payments Developer credential is issued by Stripe after a timed exam and a coding challenge on a real integration. My credential ID is {SITE.certId}. Open the <a href={SITE.cert}>credential page</a> to see the name and the issue date. Ask any Stripe developer you are comparing for the same link.
+        The Stripe Professional Payments Developer credential is issued by Stripe after a timed exam and a coding challenge on a real integration. My credential ID is {SITE.certId}. The Stripe Professional Billing Developer credential is issued after a coding challenge on Stripe Billing. My credential ID is {SITE.certBillingId}. Open the <a href={SITE.cert}>Payments credential page</a> or the <a href={SITE.certBilling}>Billing credential page</a> to see the name and the issue date. Ask any Stripe developer you are comparing for the same link.
       </Reveal>
 
       <Reveal as="h2" className="sec">Payment work on live projects</Reveal>

@@ -46,7 +46,7 @@ function postLd(p) {
           '@id': '__SITE__/#person',
           name: 'Hanzalah Seikhai',
           url: '__SITE__/',
-          jobTitle: 'Stripe Professional Payments Developer',
+          jobTitle: 'Stripe Professional Payments Developer and Stripe Professional Billing Developer',
           hasCredential: CREDENTIAL,
           sameAs: SAME_AS,
         },

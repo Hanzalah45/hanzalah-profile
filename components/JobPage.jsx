@@ -62,7 +62,7 @@ export default function JobPage({ job }) {
         { name: job.name, url },
       ])} />
       <Reveal as="h1" y={24}>{job.h1}</Reveal>
-      <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai, a <a href={SITE.cert}>{SITE.certName}</a>. {job.lead}</Reveal>
+      <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai, a <a href={SITE.cert}>{SITE.certName}</a> and a <a href={SITE.certBilling}>{SITE.certBillingName}</a>. {job.lead}</Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={job.listing}>See the fixed-price listing</a>
         <a className="btn ghost big" href="/#contact">Ask a question first</a>
@@ -113,6 +113,7 @@ export default function JobPage({ job }) {
       <Reveal as="ul">
         {job.proof.map((p) => <li key={p}>{p}</li>)}
         <li><a href={SITE.cert}>{SITE.certName}</a>, credential ID {SITE.certId}, issued by Stripe after an exam and an integration coding challenge.</li>
+        <li><a href={SITE.certBilling}>{SITE.certBillingName}</a>, credential ID {SITE.certBillingId}, issued by Stripe on 7 December 2026 after an integration coding challenge on Stripe Billing.</li>
         <li>50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, plus three client video testimonials on the <a href="/#clients">home page</a>.</li>
       </Reveal>
 

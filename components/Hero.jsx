@@ -98,6 +98,10 @@ export default function Hero() {
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.1 3 1.1 3-2.8 1.6-.9 3.1-3.2-.3L12 22l-2.4-2.1-3.2.3-.9-3.1-2.8-1.6 1.1-3-1.1-3 2.8-1.6.9-3.1 3.2.3L12 2zm-1.2 13.6l5.3-5.3-1.4-1.4-3.9 3.9-1.7-1.7-1.4 1.4 3.1 3.1z"/></svg>
           <span>{SITE.certName}</span>
         </a>
+        <a className="certchip certchip2" href={SITE.certBilling} target="_blank" rel="noopener" onClick={(e) => e.stopPropagation()} data-cursor="link">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.1 3 1.1 3-2.8 1.6-.9 3.1-3.2-.3L12 22l-2.4-2.1-3.2.3-.9-3.1-2.8-1.6 1.1-3-1.1-3 2.8-1.6.9-3.1 3.2.3L12 2zm-1.2 13.6l5.3-5.3-1.4-1.4-3.9 3.9-1.7-1.7-1.4 1.4 3.1 3.1z"/></svg>
+          <span>{SITE.certBillingName}</span>
+        </a>
         <motion.p className="hint" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.6 }}>
           {fine ? 'Move your mouse to see what Stripe sees. Click to fix it all.' : 'Tap to see what Stripe sees.'}
         </motion.p>
@@ -114,7 +118,7 @@ export default function Hero() {
             <Magnetic className="btn solid big" href={SITE.upwork}>Hire me on Upwork</Magnetic>
             <Magnetic className="btn big" href="#contact">Contact me directly</Magnetic>
           </div>
-          <p className="cert"><b>{SITE.certName}.</b> Certified by Stripe after an exam and a coding challenge. <a href={SITE.cert} target="_blank" rel="noopener">Verify the credential</a></p>
+          <p className="cert"><b>{SITE.certName}</b> (exam and coding challenge) and <b>{SITE.certBillingName}</b> (coding challenge). Both certified by Stripe. <a href={SITE.cert} target="_blank" rel="noopener">Verify Payments</a> or <a href={SITE.certBilling} target="_blank" rel="noopener">verify Billing</a></p>
         </motion.div>
         <motion.dl className="trust" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1.1 }}>
           {TRUST.map(([b, s]) => (<div key={s}><dt>{b}</dt><dd>{s}</dd></div>))}
