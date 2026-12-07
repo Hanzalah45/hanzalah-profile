@@ -8,6 +8,7 @@ import Stack from '@/components/Stack'
 import Work from '@/components/Work'
 import Process from '@/components/Process'
 import Videos from '@/components/Videos'
+import HireLinks from '@/components/HireLinks'
 import Faq from '@/components/Faq'
 import Contact from '@/components/Contact'
 import JsonLd from '@/components/JsonLd'
@@ -30,6 +31,7 @@ export default function Home() {
       <Work />
       <Process />
       <Videos />
+      <HireLinks />
       <Faq />
       <Contact />
     </>

@@ -561,3 +561,9 @@ footer{margin-top:clamp(96px,12vw,184px);background:var(--ink);color:var(--paper
 .df-hit{border-left:4px solid var(--brand);padding:2px 0 2px 14px;display:grid;gap:4px}
 .df-hit code{font:.9em var(--mono);font-weight:700}
 .df-hit a{color:var(--brand);font-weight:600}
+
+/* Home page links to the main hire pages */
+.hirelinks{max-width:46em}
+.hirelinks p{margin:0 0 18px;font-size:1.08rem}
+.hirelinks a{color:var(--brand)}
+.post h3{font-size:1.2rem;font-stretch:105%;text-transform:none;line-height:1.2;margin:26px 0 8px}
