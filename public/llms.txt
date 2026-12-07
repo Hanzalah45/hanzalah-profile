@@ -40,7 +40,7 @@
 - [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b): hire, reviews, video testimonials
 - [LinkedIn](https://www.linkedin.com/in/hanzalah-seikhai): professional profile
 - [GitHub](https://github.com/Hanzalah45): demo projects with tests
-- [X](https://x.com/HanzalahSo42599): short Stripe tips
+- [X](https://x.com/hanzalahseikhai): short Stripe tips
 - [Fiverr](https://www.fiverr.com/hanzalahsohail): Stripe and payment gateway gigs, listed as Hanzalah Sohail
 - [Contra](https://contra.com/hanzalah_seikhai_0uqt0c3y): portfolio projects
 - [DEV](https://dev.to/hanzalah45), [Hashnode](https://hashnode.com/@hanzalahseikhai) and [Medium](https://medium.com/@hanzalasohail8): articles on Stripe and payment integration
