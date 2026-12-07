@@ -70,7 +70,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="base">
-          <span>Stripe Professional Payments Developer, credential ID {SITE.certId}. Also Hanzalah M. on Upwork and Hanzalah Sohail on Fiverr.</span>
+          <span>Stripe Professional Payments Developer, credential ID {SITE.certId}. Stripe Professional Billing Developer, credential ID {SITE.certBillingId}. Also Hanzalah M. on Upwork and Hanzalah Sohail on Fiverr.</span>
           <span>Stripe is a trademark of Stripe, Inc. Not affiliated with Stripe.</span>
         </div>
       </div>

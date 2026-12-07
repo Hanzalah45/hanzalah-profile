@@ -17,7 +17,7 @@ const ld = [
     '@type': 'ProfilePage',
     '@id': '__SITE__/about/#profile',
     url: '__SITE__/about/',
-    name: 'About Hanzalah Seikhai, Stripe Professional Payments Developer',
+    name: 'About Hanzalah Seikhai, Stripe Professional Payments and Billing Developer',
     dateModified: '2026-12-06',
     mainEntity: PERSON,
   },
@@ -41,6 +41,7 @@ export default function About() {
       <Reveal as="h2" className="sec">Proof</Reveal>
       <Reveal as="ul">
         <li><a href={SITE.cert}>{SITE.certName}</a>: certified by Stripe after an exam and an integration coding challenge (credential 202677013, issued 4 December 2026).</li>
+        <li><a href={SITE.certBilling}>{SITE.certBillingName}</a>: certified by Stripe after an integration coding challenge on subscriptions and recurring billing (credential 203051883, issued 7 December 2026).</li>
         <li>50+ jobs completed and 35+ client reviews on my <a href={SITE.upwork}>Upwork profile for Stripe, webhook and payment integration work</a>, plus three client video testimonials.</li>
         <li>Stripe recurring billing and a pricing engine for the ProStart Leasing lease-to-own portal (Laravel, React, MySQL).</li>
         <li>Stripe subscription billing on eCert during a Symfony to Laravel migration.</li>

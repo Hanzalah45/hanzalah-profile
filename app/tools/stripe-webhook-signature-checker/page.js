@@ -135,7 +135,7 @@ $event = Webhook::constructEvent(
 
         <hr />
         <p>Still stuck? I fix webhook and payment problems in Laravel, Node.js, Next.js, Python and WordPress, for Stripe, PayPal and other gateways, as a fixed-price job. See how I work as a <a href="/stripe-developer/">Stripe developer</a> or for <a href="/payment-gateways/">other payment gateways</a>, hire me on <a href={SITE.upwork}>Upwork</a>, or <a href="/#contact">send me the error</a>.</p>
-        <p className="kicker">Built by Hanzalah Seikhai, Stripe Professional Payments Developer. Schemes checked against each gateway&apos;s docs and tested against Stripe&apos;s own library.</p>
+        <p className="kicker">Built by Hanzalah Seikhai, Stripe Professional Payments and Billing Developer. Schemes checked against each gateway&apos;s docs and tested against Stripe&apos;s own library.</p>
       </article>
     </div>
   )

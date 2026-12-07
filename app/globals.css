@@ -118,6 +118,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .certchip{position:absolute;z-index:6;right:clamp(18px,4.6vw,80px);bottom:24px;display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--ink);font:800 .95rem var(--disp);padding:10px 16px;text-decoration:none;cursor:pointer}
 .certchip:hover{background:var(--white)}
+.certchip:not(.certchip2){bottom:76px}
 .cert{margin-top:20px;font-size:1rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:12px}
 .cert b{color:var(--ink)}
 .cert a{text-decoration:underline}
@@ -474,6 +475,8 @@ footer{margin-top:clamp(96px,12vw,184px);background:var(--ink);color:var(--paper
   .mega .word{font-size:1.75em}
   .tape{left:18px;right:auto;font-size:.72rem}
   .certchip{right:auto;left:18px;bottom:auto;top:62px;font-size:.8rem;padding:8px 12px}
+  .certchip:not(.certchip2){bottom:auto}
+  .certchip2{top:106px;bottom:auto}
   .hint{max-width:calc(100% - 36px);top:auto;bottom:16px;font-size:.8rem}
   .also-grid,.foot{grid-template-columns:minmax(0,1fr)}
   .glance div{grid-template-columns:minmax(0,1fr);gap:2px}

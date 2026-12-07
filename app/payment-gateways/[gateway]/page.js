@@ -94,7 +94,7 @@ export default async function GatewayPage({ params }) {
 
       <Reveal as="h2" className="sec">Proof</Reveal>
       <Reveal as="ul">
-        <li><a href={SITE.cert}>{SITE.certName} (credential ID 202677013)</a>. My server side habits come from Stripe work: confirm on the server, verify webhooks, handle repeats.</li>
+        <li><a href={SITE.cert}>{SITE.certName} (credential ID 202677013)</a> and <a href={SITE.certBilling}>{SITE.certBillingName} (credential ID 203051883)</a>. My server side habits come from Stripe work: confirm on the server, verify webhooks, handle repeats.</li>
         <li>50+ jobs completed and 35+ client reviews on <a href={SITE.upwork}>Upwork</a>, plus three client video testimonials on the <a href="/#clients">home page</a>.</li>
       </Reveal>
 
