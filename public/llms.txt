@@ -49,6 +49,7 @@
 - [Services](https://hanzalah-seikhai.vercel.app/services/): every service, how a job runs, questions and answers
 
 ## Notes on Stripe and payment problems
+- [Stripe disputes and chargebacks](https://hanzalah-seikhai.vercel.app/blog/stripe-disputes-chargebacks-webhook-handling/): Dispute webhooks, evidence deadline, refunds and testing.
 - [Stripe vs PayPal vs Square vs Braintree](https://hanzalah-seikhai.vercel.app/blog/stripe-vs-paypal-square-braintree/): Five questions that decide which gateway fits, and what is the same on all of them.
 - [Save a card and charge later](https://hanzalah-seikhai.vercel.app/blog/stripe-save-card-charge-later-setupintent/): SetupIntent, off-session charges and 3D Secure.
 - [Stripe Customer Portal setup](https://hanzalah-seikhai.vercel.app/blog/stripe-customer-portal-setup/): Configuration, sessions and the webhooks that keep access in sync.
