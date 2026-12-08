@@ -96,6 +96,7 @@ export default function StripeDeveloper() {
       <Reveal as="ul">
         <li><a href="/stripe-developer/subscriptions/">Stripe subscription developer</a>: plans, trials, the Customer Portal and failed payments.</li>
         <li><a href="/stripe-developer/stripe-connect/">Stripe Connect developer</a>: seller onboarding, split payments and payouts.</li>
+        <li><a href="/stripe-developer/webhooks/">Stripe webhook developer</a>: signature errors, duplicate events, retries and events that arrive out of order.</li>
       </Reveal>
 
       <Reveal as="h2" className="sec">By stack</Reveal>

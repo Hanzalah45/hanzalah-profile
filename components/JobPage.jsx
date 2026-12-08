@@ -130,6 +130,7 @@ export default function JobPage({ job }) {
       <Reveal as="h2" className="sec">More ways I can help</Reveal>
       <Reveal as="ul">
         {other.map((o) => <li key={o.slug}><a href={`/stripe-developer/${o.slug}/`}>{o.h1}</a></li>)}
+        <li><a href="/stripe-developer/webhooks/">Stripe webhook developer for live apps</a></li>
         <li><a href="/stripe-developer/">Stripe developer for hire</a>, by job and by stack</li>
         <li><a href="/payment-gateways/">PayPal, Square, Braintree and other payment gateways</a></li>
         <li><a href="/stripe-errors/">Stripe decline codes explained</a></li>

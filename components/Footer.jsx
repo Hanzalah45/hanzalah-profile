@@ -36,6 +36,7 @@ export default function Footer() {
               <li><a href="/stripe-developer/">Hire a Stripe developer</a></li>
               <li><a href="/stripe-developer/subscriptions/">Stripe subscriptions</a></li>
               <li><a href="/stripe-developer/stripe-connect/">Stripe Connect</a></li>
+              <li><a href="/stripe-developer/webhooks/">Stripe webhooks</a></li>
               <li><a href="/payment-gateways/">Payment gateway integration</a></li>
               <li><a href="/stripe-errors/">Stripe decline codes</a></li>
               <li><a href="/tools/stripe-webhook-signature-checker/">Webhook signature checker</a></li>
