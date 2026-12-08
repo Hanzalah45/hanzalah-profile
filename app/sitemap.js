@@ -13,12 +13,13 @@ export default function sitemap() {
   const built = PAGES_UPDATED
   const latestPost = posts.map((p) => p.updated).sort().pop() || built
   return [
-    { url: `${SITE_URL}/`, lastModified: '2026-12-07' },
+    { url: `${SITE_URL}/`, lastModified: '2026-12-08' },
     { url: `${SITE_URL}/services/`, lastModified: built },
     { url: `${SITE_URL}/about/`, lastModified: built },
-    { url: `${SITE_URL}/stripe-developer/`, lastModified: built },
+    { url: `${SITE_URL}/stripe-developer/`, lastModified: '2026-12-08' },
     { url: `${SITE_URL}/stripe-developer/subscriptions/`, lastModified: built },
     { url: `${SITE_URL}/stripe-developer/stripe-connect/`, lastModified: built },
+    { url: `${SITE_URL}/stripe-developer/webhooks/`, lastModified: '2026-12-08' },
     { url: `${SITE_URL}/blog/`, lastModified: latestPost },
     ...STACKS.map((x) => ({ url: `${SITE_URL}/stripe-developer/${x.slug}/`, lastModified: built })),
     { url: `${SITE_URL}/payment-gateways/`, lastModified: built },
