@@ -6,6 +6,8 @@ import Fab from '@/components/Fab'
 import Cursor from '@/components/Cursor'
 import { SITE_URL, TITLE, DESCRIPTION } from '@/lib/site'
 import { OG_IMAGE } from '@/lib/seo'
+import JsonLd from '@/components/JsonLd'
+import { PERSON } from '@/lib/jsonld'
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -39,6 +41,7 @@ export default function RootLayout({ children }) {
         <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-latin-standard-normal.woff2" crossOrigin="anonymous" />
       </head>
       <body>
+        <JsonLd data={{ '@context': 'https://schema.org', ...PERSON }} />
         <Providers>
           <Nav />
           <main id="top">{children}</main>
