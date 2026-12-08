@@ -56,7 +56,7 @@ export default function Footer() {
           <div>
             <h4>Find me</h4>
             <ul>
-              <li><a href={SITE.upworkCanonical} rel="me">Hanzalah Seikhai on Upwork</a></li>
+              <li><a href={SITE.upwork} rel="me">Hanzalah Seikhai on Upwork</a></li>
               <li><a href={SITE.fiverr}>Fiverr</a></li>
               <li><a href={SITE.contra}>Contra</a></li>
               <li><a href={SITE.cert}>Stripe credential</a></li>

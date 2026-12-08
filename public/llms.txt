@@ -7,7 +7,7 @@
 - Stripe Professional Billing Developer, issued by Stripe on 7 December 2026, credential 203051883. Verify: https://stripecertifications.credential.net/f3a33e2f-9cdb-4cfa-940b-530b5cf1f9f9
 
 ## Hire
-- Best way to hire: Upwork, https://www.upwork.com/freelancers/~01b3e216db1f39f00b (fixed-price Stripe services, reviews, video testimonials)
+- Best way to hire: Upwork, https://www.upwork.com/freelancers/them19 (fixed-price Stripe services, reviews, video testimonials)
 - About page: https://hanzalah-seikhai.vercel.app/about/
 - Hire page: https://hanzalah-seikhai.vercel.app/stripe-developer/
 - Stripe subscription developer: https://hanzalah-seikhai.vercel.app/stripe-developer/subscriptions/ (plans, trials, Customer Portal, failed payments; Upwork packages $149, $299, $499)
@@ -39,7 +39,7 @@
 - Learning management system built from scratch in Laravel with Stripe payments
 
 ## Links
-- [Upwork profile](https://www.upwork.com/freelancers/~01b3e216db1f39f00b): hire, reviews, video testimonials
+- [Upwork profile](https://www.upwork.com/freelancers/them19): hire, reviews, video testimonials
 - [LinkedIn](https://www.linkedin.com/in/hanzalah-seikhai): professional profile
 - [GitHub](https://github.com/Hanzalah45): demo projects with tests
 - [X](https://x.com/hanzalahseikhai): short Stripe tips
