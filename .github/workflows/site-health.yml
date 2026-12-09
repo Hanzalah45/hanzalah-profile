@@ -1,0 +1,60 @@
+name: Site health
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+    - cron: '41 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SITE: https://hanzalah-seikhai.vercel.app
+
+jobs:
+  uptime:
+    if: github.event.schedule != '41 2 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check key pages
+        run: |
+          fail=0
+          for path in / /stripe-developer/ /stripe-developer/laravel/ /stripe-developer/webhooks/ /stripe-developer/subscriptions/ /payment-gateways/ /services/ /blog/ /tools/stripe-webhook-signature-checker/ /robots.txt /sitemap.xml; do
+            code=$(curl -s -o /tmp/body -w '%{http_code}' -m 20 -L "$SITE$path" || echo 000)
+            if [ "$code" != "200" ]; then
+              sleep 20
+              code=$(curl -s -o /tmp/body -w '%{http_code}' -m 20 -L "$SITE$path" || echo 000)
+            fi
+            echo "$code $path"
+            if [ "$code" != "200" ]; then fail=1; fi
+            case "$path" in
+              *.txt|*.xml) ;;
+              *) if grep -qi '<meta name="robots" content="[^"]*noindex' /tmp/body; then echo "noindex found on $path"; fail=1; fi ;;
+            esac
+          done
+          exit $fail
+
+  sitemap:
+    if: github.event.schedule == '41 2 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check every sitemap URL, canonical and robots.txt
+        run: |
+          fail=0
+          curl -s -m 20 "$SITE/robots.txt" -o robots.txt
+          grep -qi '^Disallow: /$' robots.txt && { echo "robots.txt blocks the whole site"; fail=1; }
+          curl -s -m 30 "$SITE/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' > urls.txt
+          count=$(wc -l < urls.txt)
+          echo "sitemap URLs: $count"
+          if [ "$count" -lt 50 ]; then echo "sitemap looks too small"; fail=1; fi
+          while read -r url; do
+            code=$(curl -s -o page.html -w '%{http_code}' -m 20 "$url" || echo 000)
+            if [ "$code" != "200" ]; then echo "$code $url"; fail=1; continue; fi
+            if grep -qi '<meta name="robots" content="[^"]*noindex' page.html; then echo "noindex $url"; fail=1; fi
+            canon=$(grep -o '<link rel="canonical" href="[^"]*"' page.html | head -1 | sed 's/.*href="//;s/"$//')
+            if [ -n "$canon" ] && [ "$canon" != "$url" ]; then echo "canonical mismatch $url -> $canon"; fail=1; fi
+          done < urls.txt
+          exit $fail
