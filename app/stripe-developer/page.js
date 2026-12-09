@@ -9,7 +9,7 @@ import { GATEWAYS } from '@/lib/gateways'
 
 export const metadata = withSocial({
   title: { absolute: 'Stripe Certified Developer for Hire | Hanzalah Seikhai' },
-  description: 'Hire a Stripe Professional Payments and Billing Developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
+  description: 'Hire a 2x Stripe certified developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
   alternates: { canonical: '/stripe-developer/' },
 })
 
