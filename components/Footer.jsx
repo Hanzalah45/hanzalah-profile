@@ -67,6 +67,7 @@ export default function Footer() {
               <li><a href={SITE.devto} rel="me">DEV</a></li>
               <li><a href={SITE.hashnode} rel="me">Hashnode</a></li>
               <li><a href={SITE.medium} rel="me">Medium</a></li>
+              <li><a href={SITE.peerlist} rel="me">Peerlist</a></li>
             </ul>
           </div>
         </div>

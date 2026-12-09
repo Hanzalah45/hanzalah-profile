@@ -51,7 +51,7 @@ export default function About() {
 
       <Reveal as="h2" className="sec">Hire me</Reveal>
       <Reveal as="p">
-        The easiest way is through my <a href={SITE.upwork}>Upwork profile</a>, where the reviews are and where a fixed-price milestone keeps your payment held until you approve the work. Each fixed-price Stripe service is listed on the <a href="/services/">services page</a>. I am also on <a href={SITE.fiverr}>Fiverr</a>, <a href={SITE.contra}>Contra</a>, <a href={SITE.github}>GitHub</a>, <a href={SITE.linkedin}>LinkedIn</a>, <a href={SITE.devto}>DEV</a>, <a href={SITE.hashnode}>Hashnode</a> and <a href={SITE.medium}>Medium</a>.
+        The easiest way is through my <a href={SITE.upwork}>Upwork profile</a>, where the reviews are and where a fixed-price milestone keeps your payment held until you approve the work. Each fixed-price Stripe service is listed on the <a href="/services/">services page</a>. I am also on <a href={SITE.fiverr}>Fiverr</a>, <a href={SITE.contra}>Contra</a>, <a href={SITE.github}>GitHub</a>, <a href={SITE.linkedin}>LinkedIn</a>, <a href={SITE.devto}>DEV</a>, <a href={SITE.hashnode}>Hashnode</a>, <a href={SITE.medium}>Medium</a> and <a href={SITE.peerlist}>Peerlist</a>.
       </Reveal>
 
       <Reveal as="h2" className="sec">Notes</Reveal>
