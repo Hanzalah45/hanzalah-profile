@@ -8,6 +8,7 @@ import { SITE_URL, TITLE, DESCRIPTION } from '@/lib/site'
 import { OG_IMAGE } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 import { PERSON } from '@/lib/jsonld'
+import { Analytics } from '@vercel/analytics/next'
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -49,6 +50,7 @@ export default function RootLayout({ children }) {
           <Fab />
           <Cursor />
         </Providers>
+        <Analytics />
       </body>
     </html>
   )
