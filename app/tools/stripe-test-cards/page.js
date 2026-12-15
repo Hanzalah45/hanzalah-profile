@@ -62,6 +62,7 @@ export default function StripeTestCards() {
           <li>Test the decline your customers hit most, not only the generic one. See <a href="/stripe-errors/">what each decline code means and whether to retry</a>.</li>
           <li>For subscriptions, use the card that attaches but fails on charge, then watch <code>invoice.payment_failed</code> reach your webhook.</li>
           <li>Run the 3D Secure cards with a payment made while the customer is away, because this is the case most integrations miss.</li>
+          <li>Full walkthrough of the failure paths to test before launch: <a href="/blog/stripe-test-cards-how-to-test-payments/">how to test every Stripe payment outcome</a>.</li>
           <li>If your webhook never fires or fails the signature check, use the <a href="/tools/stripe-webhook-signature-checker/">webhook signature checker</a>.</li>
         </ul>
         <h2>Questions</h2>
