@@ -8,8 +8,8 @@ import { STACKS } from '@/lib/stacks'
 import { GATEWAYS } from '@/lib/gateways'
 
 export const metadata = withSocial({
-  title: { absolute: 'Stripe Certified Developer for Hire | Hanzalah Seikhai' },
-  description: 'Hire a 2x Stripe certified developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe, PayPal, Square and more.',
+  title: { absolute: 'Hire a Stripe Developer | Remote Stripe API Developer | Hanzalah Seikhai' },
+  description: 'Hire a 2x Stripe certified remote developer for Laravel, Node.js, Next.js, Python, WordPress, Shopify and mobile apps. Stripe API, PayPal, Square and more.',
   alternates: { canonical: '/stripe-developer/' },
 })
 
