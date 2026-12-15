@@ -1,4 +1,5 @@
 import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import Contact from '@/components/Contact'
 import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
@@ -47,6 +48,7 @@ export default async function StackPage({ params }) {
     ],
   }
   return (
+    <>
     <div className="wrap doc">
       <JsonLd data={ld} />
       <JsonLd data={breadcrumbLd([
@@ -58,7 +60,7 @@ export default async function StackPage({ params }) {
       <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai. {s.intro}</Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
-        <a className="btn ghost big" href="/#contact">Send the error</a>
+        <a className="btn ghost big" href="#contact">Send the error</a>
       </Reveal>
       <Reveal as="h2" className="sec">What I do in {s.name}</Reveal>
       <Reveal as="ul">{s.points.map((p) => <li key={p}>{p}</li>)}</Reveal>
@@ -83,5 +85,7 @@ export default async function StackPage({ params }) {
       <Reveal as="p">By job: <a href="/stripe-developer/subscriptions/">Stripe subscription developer</a>, <a href="/stripe-developer/stripe-connect/">Stripe Connect developer</a> and <a href="/stripe-developer/webhooks/">Stripe webhook developer</a>.</Reveal>
       <Reveal as="p">Also see <a href="/stripe-errors/">Stripe decline codes explained</a>, <a href="/payment-gateways/">PayPal, Square, Braintree and other payment gateways</a>, and every <a href="/services/">fixed-price service</a>.</Reveal>
     </div>
+    <Contact />
+    </>
   )
 }

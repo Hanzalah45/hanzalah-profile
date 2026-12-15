@@ -1,4 +1,5 @@
 import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import Contact from '@/components/Contact'
 import { withSocial } from '@/lib/seo'
 import { notFound } from 'next/navigation'
 import { Reveal } from '@/components/Motion'
@@ -50,6 +51,7 @@ export default async function GatewayPage({ params }) {
     ],
   }
   return (
+    <>
     <div className="wrap doc gw">
       <JsonLd data={ld} />
       <JsonLd data={breadcrumbLd([
@@ -61,7 +63,7 @@ export default async function GatewayPage({ params }) {
       <Reveal as="p" className="lead" delay={0.08}>I am Hanzalah Seikhai. {g.intro}</Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
-        <a className="btn ghost big" href="/#contact">Send the error</a>
+        <a className="btn ghost big" href="#contact">Send the error</a>
       </Reveal>
 
       <Reveal as="h2" className="sec">How a safe {g.name} payment works</Reveal>
@@ -115,5 +117,7 @@ export default async function GatewayPage({ params }) {
       </Reveal>
       <Reveal as="p">See the <a href="/payment-gateways/">payment gateway integration overview</a> and every <a href="/services/">fixed-price service</a>.</Reveal>
     </div>
+    <Contact />
+    </>
   )
 }

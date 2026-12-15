@@ -1,4 +1,5 @@
 import { Reveal } from '@/components/Motion'
+import Contact from '@/components/Contact'
 import JsonLd from '@/components/JsonLd'
 import { CREDENTIAL, SAME_AS, breadcrumbLd } from '@/lib/jsonld'
 import { withSocial } from '@/lib/seo'
@@ -85,6 +86,7 @@ export default function WebhooksPage() {
     ],
   }
   return (
+    <>
     <div className="wrap doc">
       <JsonLd data={ld} />
       <JsonLd data={breadcrumbLd([
@@ -98,7 +100,7 @@ export default function WebhooksPage() {
       </Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
-        <a className="btn ghost big" href="/#contact">Send the error</a>
+        <a className="btn ghost big" href="#contact">Send the error</a>
       </Reveal>
 
       <Reveal as="h2" className="sec">What you get</Reveal>
@@ -161,5 +163,7 @@ export default function WebhooksPage() {
       </Reveal>
       <Reveal as="p">By stack: {STACKS.map((s, i) => <span key={s.slug}><a href={`/stripe-developer/${s.slug}/`}>{s.name}</a>{i < STACKS.length - 1 ? ', ' : '.'}</span>)}</Reveal>
     </div>
+    <Contact />
+    </>
   )
 }

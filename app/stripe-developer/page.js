@@ -1,4 +1,5 @@
 import { CREDENTIAL, SAME_AS, breadcrumbLd } from '@/lib/jsonld'
+import Contact from '@/components/Contact'
 import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
@@ -49,6 +50,7 @@ const ld = {
 
 export default function StripeDeveloper() {
   return (
+    <>
     <div className="wrap doc">
       <JsonLd data={ld} />
       <Reveal as="h1" y={24}>Stripe certified developer for hire</Reveal>
@@ -57,7 +59,7 @@ export default function StripeDeveloper() {
       </Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
-        <a className="btn ghost big" href="/#contact">Send the error</a>
+        <a className="btn ghost big" href="#contact">Send the error</a>
       </Reveal>
 
       <Reveal as="h2" className="sec">Proof</Reveal>
@@ -118,5 +120,7 @@ export default function StripeDeveloper() {
         ))}
       </div>
     </div>
+    <Contact />
+    </>
   )
 }

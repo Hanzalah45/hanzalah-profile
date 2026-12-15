@@ -1,4 +1,5 @@
 import { CREDENTIAL, SAME_AS } from '@/lib/jsonld'
+import Contact from '@/components/Contact'
 import { withSocial } from '@/lib/seo'
 import { Reveal } from '@/components/Motion'
 import JsonLd from '@/components/JsonLd'
@@ -59,6 +60,7 @@ const ld = {
 
 export default function PaymentGateways() {
   return (
+    <>
     <div className="wrap doc gw">
       <JsonLd data={ld} />
       <JsonLd data={breadcrumbLd([
@@ -71,7 +73,7 @@ export default function PaymentGateways() {
       </Reveal>
       <Reveal className="cta" delay={0.12}>
         <a className="btn solid big" href={SITE.upwork}>Hire me on Upwork</a>
-        <a className="btn ghost big" href="/#contact">Send the error</a>
+        <a className="btn ghost big" href="#contact">Send the error</a>
       </Reveal>
 
       <Reveal as="h2" className="sec">Stripe first, every other gateway too</Reveal>
@@ -151,5 +153,7 @@ export default function PaymentGateways() {
         ))}
       </div>
     </div>
+    <Contact />
+    </>
   )
 }
