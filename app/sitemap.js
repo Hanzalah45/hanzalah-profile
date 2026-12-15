@@ -27,6 +27,7 @@ export default function sitemap() {
     { url: `${SITE_URL}/stripe-errors/`, lastModified: '2026-12-07' },
     { url: `${SITE_URL}/tools/`, lastModified: '2026-12-07' },
     { url: `${SITE_URL}/tools/stripe-webhook-signature-checker/`, lastModified: '2026-12-07' },
+    { url: `${SITE_URL}/tools/stripe-test-cards/`, lastModified: '2026-12-15' },
     ...DETAILED.map((d) => ({ url: `${SITE_URL}/stripe-errors/${d.code}/`, lastModified: d.updated || built })),
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}/`, lastModified: p.updated })),
   ]

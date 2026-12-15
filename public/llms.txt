@@ -18,6 +18,7 @@
 - Gateway pages: https://hanzalah-seikhai.vercel.app/payment-gateways/paypal/, https://hanzalah-seikhai.vercel.app/payment-gateways/square/, https://hanzalah-seikhai.vercel.app/payment-gateways/braintree/, https://hanzalah-seikhai.vercel.app/payment-gateways/authorize-net/, https://hanzalah-seikhai.vercel.app/payment-gateways/razorpay/, https://hanzalah-seikhai.vercel.app/payment-gateways/adyen/
 - Stripe decline codes explained, with fixes and a lookup box for pasted errors: https://hanzalah-seikhai.vercel.app/stripe-errors/
 - Free Stripe webhook signature checker, in the browser. Finds why verification fails. Also checks Paddle, Lemon Squeezy, Razorpay, Shopify, Square and Paystack, and builds the PayPal signed message: https://hanzalah-seikhai.vercel.app/tools/stripe-webhook-signature-checker/
+- Free Stripe test card numbers, searchable: cards that pay, decline codes, 3D Secure, disputes and refund failures: https://hanzalah-seikhai.vercel.app/tools/stripe-test-cards/
 - All free tools: https://hanzalah-seikhai.vercel.app/tools/
 - Open source Laravel package for idempotent Stripe webhook processing, out-of-order protection and replay of missed events: https://github.com/Hanzalah45/laravel-stripe-event-guard
 - Stripe webhook code examples for every stack (GitHub): https://github.com/Hanzalah45/stripe-webhook-examples
