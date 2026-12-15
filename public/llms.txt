@@ -61,6 +61,7 @@
 - [Stripe Radar rules](https://hanzalah-seikhai.vercel.app/blog/stripe-radar-rules/): Risk levels, first rules, lists and card testing.
 - [Stripe test clocks](https://hanzalah-seikhai.vercel.app/blog/stripe-test-clocks-subscription-testing/): Move time forward to test renewals, trials and dunning.
 - [Stripe Tax setup](https://hanzalah-seikhai.vercel.app/blog/stripe-tax-setup/): Registrations, tax codes, addresses and automatic_tax.
+- [Stripe test cards and how to use them](https://hanzalah-seikhai.vercel.app/blog/stripe-test-cards-how-to-test-payments/): Cards for success, declines, 3D Secure and disputes, plus what to check.
 - [Stripe payout reconciliation](https://hanzalah-seikhai.vercel.app/blog/stripe-payout-reconciliation-balance-transactions/): Balance transactions per payout, fees, refunds and reports.
 - [PaymentIntent statuses and events](https://hanzalah-seikhai.vercel.app/blog/stripe-paymentintent-statuses-events/): requires_payment_method to succeeded, and which events to handle.
 - [Stripe Checkout subscriptions](https://hanzalah-seikhai.vercel.app/blog/stripe-checkout-subscription-integration/): Prices, session, webhooks and access control.
