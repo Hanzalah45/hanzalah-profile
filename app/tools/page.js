@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 
 export const metadata = withSocial({
   title: { absolute: 'Free Stripe and Payment Tools | Hanzalah Seikhai' },
-  description: 'Free tools for Stripe and payment gateway developers: a webhook signature checker, Stripe test card numbers, and a decline code lookup.',
+  description: 'Free tools for Stripe developers: a webhook signature checker, Stripe test card numbers and a decline code lookup.',
   alternates: { canonical: '/tools/' },
 })
 

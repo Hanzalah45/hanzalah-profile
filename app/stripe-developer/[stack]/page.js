@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
   const title = `Stripe Developer for ${s.name} | Hanzalah Seikhai`
   return withSocial({
     title: { absolute: s.metaTitle || (title.length <= 60 ? title : `Stripe Developer for ${s.name}`) },
-    description: `Hire Hanzalah Seikhai, a freelance Stripe developer for ${s.name}. Subscriptions, webhooks, Checkout and payment bug fixes in live apps.`,
+    description: `Hire Hanzalah Seikhai, a freelance Stripe developer for ${s.name}. Subscriptions, webhooks, Checkout and payment bug fixes.`,
     alternates: { canonical: `/stripe-developer/${s.slug}/` },
   })
 }
